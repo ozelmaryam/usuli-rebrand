@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usuli · Handmade skincare from Racha, Georgia</title>
+<meta property="og:title" content="Usuli · Handmade skincare from Racha, Georgia">
+<meta property="og:description" content="Balms, oils and a coffee scrub from five family recipes, made by hand in Racha. Concept by Maryam Özel.">
+<meta property="og:image" content="images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2222%27 fill=%27%23103523%27/%3E%3Cpath d=%27M14 66 34 38 45 53C48 58 50 63 50 63S52 58 55 53L66 38 86 66%27 fill=%27none%27 stroke=%27%23F6F5EE%27 stroke-width=%276%27 stroke-linejoin=%27round%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<meta name="description" content="Handmade botanical skincare from Racha, Georgia. Concept website by Maryam Özel.">
+<!-- fonts are self-hosted: faster, and no visitor data goes to Google (GDPR) -->
+<style>@font-face{font-family:'Cormorant Garamond';font-weight:300;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-weight:300;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-300-italic.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'DM Sans';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'DM Sans';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'DM Sans';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-600-normal.woff2) format('woff2')}@media (max-width:820px){.hero-bg{background-image:url(images/hero-640.webp)}}
+</style>
+<link rel="preload" href="fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE calm, confident, botanical. IDEA one tin travels through the page like a guided tour.
+   PICTURE the real product, always branded. COLOUR fresh paper, deep forest, vivid leaf, lime light, brass.
+   TYPE Cormorant Garamond display, DM Sans text. LAYOUT full-bleed scroll scenes, pinned chapters, native scroll only. */
+:root{
+  --paper:#F6F5EE;--linen:#ECEBE0;--forest:#103523;--leaf:#2C7A47;--fresh:#5FAE5E;--lime:#D3E98F;--brass:#C9A44C;
+  --ink:#13201A;--muted:#47534A;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);--ease2:cubic-bezier(.76,0,.24,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--leaf);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(42px,5.6vw,80px)}
+i{font-style:italic}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
+.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--leaf);font-weight:600}
+.skip{position:absolute;left:-999px;top:8px;background:var(--forest);color:#fff;padding:10px 16px;z-index:200}.skip:focus{left:8px}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:99px;border:1px solid var(--forest);background:var(--forest);color:var(--paper);text-decoration:none;font-size:15px;font-weight:500;overflow:hidden;isolation:isolate;transition:color .5s var(--ease),transform .35s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;background:var(--leaf);transform:translateY(101%);border-radius:inherit;transition:transform .55s var(--ease2);z-index:-1}
+.btn:hover::before{transform:none}
+.btn.ghost{background:transparent;color:var(--forest)}
+.btn.ghost:hover{color:var(--paper)}
+.btn.light{background:var(--lime);border-color:var(--lime);color:var(--forest)}
+.btn svg{width:16px;height:16px;transition:transform .45s var(--ease)}.btn:hover svg{transform:translateX(4px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>/* Lenis smooth scrolling (MIT) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+
+.lenis [data-lenis-prevent],
+.lenis [data-lenis-prevent-wheel],
+.lenis [data-lenis-prevent-touch],
+.lenis [data-lenis-prevent-vertical],
+.lenis [data-lenis-prevent-horizontal] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+.lenis.lenis-autoToggle {
+  transition-property: overflow;
+  transition-duration: 1ms;
+  transition-behavior: allow-discrete;
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 120 48">
+    <path d="M4 42 29 10 43 28C46.1 32 50 41 60 41S73.9 32 77 28L91 10 116 42" fill="none" stroke="currentColor" stroke-width="3.6" style="stroke-width:var(--mw,3.6)" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M0 45H120" stroke="var(--sprig,currentColor)" stroke-width="1.4" opacity=".8"/>
+  </symbol>
+  <symbol id="leafs" viewBox="0 0 100 160"><path d="M50 158C50 120 48 80 50 6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M50 150C8 120 4 60 50 4C96 60 92 120 50 150Z" fill="currentColor"/><path d="M50 140V20M50 110 30 90M50 90 70 70M50 70 32 52M50 52 66 38" stroke="rgba(255,255,255,.25)" stroke-width="1.4" fill="none"/></symbol>
+  <symbol id="sprig" viewBox="0 0 120 220"><path d="M60 218C58 160 64 100 58 4" stroke="currentColor" stroke-width="2.4" fill="none"/><g fill="currentColor"><ellipse cx="40" cy="170" rx="22" ry="9" transform="rotate(-30 40 170)"/><ellipse cx="82" cy="150" rx="22" ry="9" transform="rotate(30 82 150)"/><ellipse cx="40" cy="120" rx="20" ry="8" transform="rotate(-32 40 120)"/><ellipse cx="80" cy="98" rx="20" ry="8" transform="rotate(32 80 98)"/><ellipse cx="43" cy="70" rx="18" ry="7" transform="rotate(-34 43 70)"/><ellipse cx="76" cy="48" rx="16" ry="6.5" transform="rotate(34 76 48)"/><ellipse cx="58" cy="14" rx="7" ry="14"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol>
+</svg>
+
+<!-- INTRO -->
+<style>
+.intro{position:fixed;inset:0;z-index:150;background:var(--forest);color:var(--paper);display:grid;place-items:center;clip-path:inset(0 0 0 0);transition:clip-path .8s var(--ease2)}
+.intro.done{clip-path:inset(0 0 100% 0)}
+.intro .in{display:flex;flex-direction:column;align-items:center;gap:14px}
+.intro svg{width:130px;height:52px;color:var(--paper);--sprig:var(--lime);opacity:0;transform:translateY(14px);animation:introIn .6s var(--ease) .05s forwards}
+.intro .wm{font-family:var(--serif);font-size:34px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;display:flex;overflow:hidden;margin-right:-.4em}
+.intro .wm span{display:inline-block;transform:translateY(110%);animation:up .55s var(--ease) forwards}
+.intro .bar{width:120px;height:1px;background:rgba(246,245,238,.2);overflow:hidden}
+.intro .bar i{display:block;height:100%;background:var(--lime);transform-origin:left;transform:scaleX(0);animation:bar .75s var(--ease) .05s forwards}
+@keyframes introIn{to{opacity:1;transform:none}}
+@keyframes up{to{transform:none}}
+@keyframes bar{to{transform:scaleX(1)}}
+</style>
+<div class="intro" id="intro" aria-hidden="true"><div class="in">
+  <svg><use href="#mark"/></svg>
+  <div class="wm"><span style="animation-delay:.1s">U</span><span style="animation-delay:.15s">S</span><span style="animation-delay:.2s">U</span><span style="animation-delay:.25s">L</span><span style="animation-delay:.3s">I</span></div>
+  <div class="bar"><i></i></div>
+</div></div>
+
+<!-- HEADER -->
+<style>
+.header{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .5s var(--ease),box-shadow .5s var(--ease),transform .6s var(--ease)}
+.header.solid{background:rgba(246,245,238,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 rgba(16,53,35,.08)}
+.header.hide{transform:translateY(-100%)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--forest)}
+.brand svg{width:46px;height:19px;margin-top:2px;--mw:6}
+.brand span{font-family:var(--serif);font-size:21px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;line-height:1;margin-top:6px}
+.nav{display:flex;gap:30px;font-size:15px}
+.nav a{text-decoration:none;padding:12px 2px;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease2)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.lang{min-width:46px;min-height:46px;border-radius:99px;border:1px solid rgba(16,53,35,.2);background:transparent;font:600 14px var(--sans);color:var(--forest);cursor:pointer;margin-right:8px}
+.lang:hover{background:rgba(16,53,35,.06)}
+.basket{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 6px 0 18px;border-radius:99px;border:1px solid rgba(16,53,35,.2);background:transparent;font-size:15px}
+.basket .count{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:99px;background:var(--forest);color:var(--paper);font-size:13px;transition:transform .5s var(--ease),background .5s}
+.basket .count.bump{transform:scale(1.3);background:var(--leaf)}
+.menu-btn{display:none;width:46px;height:46px;border:0;background:transparent;align-items:center;justify-content:center}
+.progress{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--leaf);transform-origin:left;transform:scaleX(0)}
+@media (max-width:900px){
+  .nav{position:fixed;inset:74px 0 auto 0;flex-direction:column;gap:0;background:var(--paper);padding:8px 24px 24px;box-shadow:0 20px 30px rgba(0,0,0,.06);clip-path:inset(0 0 100% 0);transition:clip-path .6s var(--ease2)}
+  .nav.open{clip-path:inset(0)}
+  .nav a{padding:16px 0;border-bottom:1px solid rgba(16,53,35,.1);font-family:var(--serif);font-size:28px}
+  .menu-btn{display:inline-flex}
+  .basket .lbl{display:none}.basket{padding:0 6px}
+}
+</style>
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Usuli, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Usuli</span></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="#collection">Shop</a><a href="#ingredients">Ingredients</a><a href="#story">Our story</a><a href="#stockists">Where to buy</a></nav>
+    <div style="display:flex;align-items:center;gap:6px">
+      <button class="basket" type="button" id="basketBtn" aria-label="Basket, 0 items"><span class="lbl">Basket</span><span class="count" id="count">0</span></button>
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<style>
+.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;align-items:center;background:#cfe0c0}
+.hero-bg{position:absolute;inset:-8% -3%;background:url(images/hero.webp) 70% 50%/cover no-repeat;filter:saturate(1.35) contrast(1.04);transform:scale(1.08);transition:transform 2.4s var(--ease)}
+body.ready .hero-bg{transform:scale(1)}
+.hero-wash{position:absolute;inset:0;background:linear-gradient(90deg,rgba(246,245,238,.93) 0%,rgba(246,245,238,.7) 34%,rgba(246,245,238,0) 60%)}
+.dapple{position:absolute;inset:-25%;pointer-events:none;mix-blend-mode:soft-light;opacity:.8;background:radial-gradient(closest-side,rgba(255,248,205,.95),transparent) 18% 28%/24% 32% no-repeat,radial-gradient(closest-side,rgba(255,248,205,.8),transparent) 50% 64%/18% 24% no-repeat,radial-gradient(closest-side,rgba(255,248,205,.95),transparent) 78% 22%/28% 30% no-repeat;animation:dapple 16s ease-in-out infinite alternate}
+@keyframes dapple{50%{transform:translate(4%,-3%)}to{transform:translate(-3%,2%)}}
+.hero .wrap{position:relative;z-index:3;width:100%;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:20px;padding-top:110px;padding-bottom:90px}
+.hero h1{font-size:clamp(58px,8vw,124px);margin:16px 0 26px;line-height:.92}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .l span{display:block;transform:translateY(105%);transition:transform 1.2s var(--ease)}
+.hero h1 .l:nth-child(2) span{transition-delay:.1s;color:var(--leaf)}
+body.ready .hero h1 .l span{transform:none}
+.hero .fade{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease) .45s,transform 1s var(--ease) .45s}
+body.ready .hero .fade{opacity:1;transform:none}
+.hero p{font-size:18px;color:#22302A;max-width:430px;margin:0 0 34px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.trust{list-style:none;max-width:470px;display:flex;flex-wrap:wrap;gap:6px 22px;margin:28px 0 0;padding:0;font-size:14px;color:#22302A}
+.trust li{display:flex;align-items:center;gap:8px}.trust li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--leaf)}
+.hero-stage{position:relative;height:min(64vh,580px);display:flex;align-items:flex-end;justify-content:center;padding-bottom:9%}
+.slot{width:clamp(230px,29vw,440px);aspect-ratio:636/602}
+#slotHero{transform:translateX(6%)}
+.hshadow{position:absolute;left:50%;bottom:6%;width:clamp(180px,22vw,330px);height:34px;transform:translateX(-44%);border-radius:50%;background:radial-gradient(closest-side,rgba(12,30,20,.42),transparent);filter:blur(3px);animation:shadow 6.5s ease-in-out infinite}
+@keyframes shadow{50%{transform:translateX(-44%) scale(.84);opacity:.55}}
+.leaf{position:absolute;z-index:2;pointer-events:none}
+.leaf img{width:100%;height:auto;transform-origin:50% 90%;animation:sway var(--d,9s) ease-in-out infinite alternate;filter:drop-shadow(0 18px 22px rgba(16,53,35,.25))}
+.l1{left:-30px;top:13%;width:150px;--d:10s;--r:4deg}.l1 img{transform:rotate(28deg)}
+.l2{right:3%;top:16%;width:110px;--d:12s;--r:7deg;filter:blur(1.5px)}
+.l3{left:41%;bottom:-40px;width:180px;--d:11s;--r:5deg;filter:blur(3px);opacity:.9}
+.l4{right:-20px;bottom:-60px;width:120px;--d:9s;--r:4deg;filter:blur(4px)}
+@media (max-width:820px){.l1{width:74px;left:auto;right:-14px;top:84px}.l1 img{transform:rotate(-30deg)}.l2{width:60px;top:auto;bottom:6%;right:auto;left:4%}.l3,.l4{display:none}}
+@keyframes sway{from{transform:rotate(calc(var(--r,6deg)*-1))}to{transform:rotate(var(--r,6deg))}}
+.cue{position:absolute;left:50%;bottom:22px;z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;color:var(--muted);text-decoration:none}
+.cue span{width:1px;height:44px;background:linear-gradient(var(--forest),transparent);animation:cue 2.6s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}to{transform:scaleY(1);opacity:0}}
+@media (max-width:820px){
+  .hero{align-items:flex-start}
+  .hero .wrap{grid-template-columns:1fr;padding-top:92px;padding-bottom:24px;gap:0}
+  .hero h1{font-size:46px;margin:10px 0 14px}.hero p{font-size:16px;margin-bottom:20px}
+  .hero .ctas .btn{min-height:48px;padding:0 20px}.trust{margin-top:16px;font-size:13px;gap:4px 14px}
+  .hero-wash{background:linear-gradient(180deg,rgba(246,245,238,.95) 0%,rgba(246,245,238,.72) 46%,rgba(246,245,238,0) 72%)}
+  .hero-stage{height:30svh;min-height:200px;padding-bottom:2%}
+  .slot{width:min(46vw,230px)}
+  .cue{display:none}
+  .leaf.l1{display:none}
+}
+</style>
+<section class="hero" id="top" aria-label="Introduction">
+  <div class="hero-bg" data-par="0.22"></div>
+  <div class="dapple" aria-hidden="true"></div>
+  <div class="hero-wash" aria-hidden="true"></div>
+  <div class="leaf l1" data-par="-0.3" aria-hidden="true"><img src="images/i_olive.webp" alt=""></div>
+  <div class="leaf l2" data-par="-0.55" aria-hidden="true"><img src="images/i_rose.webp" alt=""></div>
+  <div class="leaf l3" data-par="-0.7" aria-hidden="true"><img src="images/i_olive.webp" alt=""></div>
+  <div class="leaf l4" data-par="-0.85" aria-hidden="true"><img src="images/i_aloe.webp" alt=""></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow fade">Handmade skincare from Racha, Georgia</div>
+      <h1><span class="l"><span>Mountain recipes,</span></span><span class="l"><span><i>made by hand.</i></span></span></h1>
+      <p class="fade">Balms, an oil and a coffee scrub from five family recipes, made in small batches by Khatia and Nani in the Georgian mountains.</p>
+      <div class="ctas fade"><a class="btn magnet" href="#collection">Shop the collection <svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn ghost magnet" href="#story">Our story</a></div>
+      <ul class="trust fade" aria-label="Why shop with us"><li>From €22</li><li>Free delivery over €60</li><li>Plastic-free, refillable tins</li></ul>
+    </div>
+    <div class="hero-stage"><div class="hshadow" id="hshadow" aria-hidden="true"></div><div class="slot" id="slotHero" aria-hidden="true"></div></div>
+  </div>
+  <a class="cue" href="#ingredients">Scroll<span></span></a>
+</section>
+
+<!-- TRAVELLING TIN -->
+<style>
+.traveler{position:fixed;left:0;top:0;z-index:30;pointer-events:none;will-change:transform,width}
+.traveler .rot{transform-origin:50% 60%}
+.floater{animation:float 6.5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+</style>
+<div class="traveler" id="trav" aria-hidden="true"><div class="rot" id="travRot"><div class="floater" data-pack="p1"></div></div></div>
+
+<!-- PROMISES -->
+<style>
+.promises{position:relative;z-index:5;background:var(--paper);padding:clamp(80px,10vw,130px) 0}
+.promises .wrap{display:grid;grid-template-columns:minmax(0,44%) 1fr}
+.promises ul{list-style:none;margin:0;padding:0}
+.prom-slot{display:none}
+.promises li{padding:22px 0;border-top:1px solid rgba(16,53,35,.16)}
+.promises li:last-child{border-bottom:1px solid rgba(16,53,35,.16)}
+.promises b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,2.9vw,44px);line-height:1.1;color:var(--forest)}
+.promises b i{color:var(--leaf)}
+.promises span{display:block;margin-top:8px;font-size:16px;color:#2C3830}
+.promises li:nth-child(2){transition-delay:.12s}.promises li:nth-child(3){transition-delay:.24s}
+@media (max-width:820px){.prom-slot{display:block;width:44vw;margin:0 auto 26px}.promises{padding:40px 0 64px}.promises .wrap{grid-template-columns:1fr}.promises ul{max-width:100%}.promises b{font-size:26px}.promises span{font-size:15px}.promises li{padding:18px 0}}
+</style>
+<section class="promises" aria-label="Our promises"><div class="wrap"><div class="slot prom-slot" id="slotProm" aria-hidden="true"></div><ul>
+  <li class="rv"><b>Five family recipes, <i>from our grandmother</i></b><span>Our grandmother's balms, trusted in Racha for generations</span></li>
+  <li class="rv"><b>Made by <i>Khatia and Nani</i></b><span>Every tin is mixed and filled by hand</span></li>
+  <li class="rv"><b>Herbs and beeswax from Racha, in <i>the Georgian mountains</i></b><span>Many gathered a short walk from the workshop</span></li>
+</ul><div aria-hidden="true"></div></div></section>
+
+<!-- ORBIT -->
+<style>
+.orbit{position:relative;height:235vh;background:var(--linen);overflow:clip}
+.orbit-sticky{position:sticky;top:0;height:100svh;overflow:hidden;z-index:31}
+.bw-wrap{position:sticky;top:0;height:100svh;margin-bottom:-100svh;overflow:hidden;z-index:1}
+.bigword{position:absolute;top:50%;left:0;white-space:nowrap;font-family:var(--serif);font-weight:500;font-size:30vw;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(44,122,71,.28);transform:translateY(-40%);will-change:transform;pointer-events:none;user-select:none}
+.orbit-head{position:absolute;top:clamp(92px,13vh,124px);left:0;right:0;text-align:center;z-index:31;padding:0 20px;pointer-events:none}
+.orbit-head h2{font-size:clamp(34px,4.4vw,62px);margin-top:12px}
+.orbit-head h2 i{color:var(--leaf)}
+.orbit-center{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);z-index:2}
+#slotOrbit{width:clamp(210px,25vw,360px)}
+.ing{position:absolute;left:50%;top:58%;z-index:3;width:clamp(150px,15vw,210px);text-align:center;opacity:0;will-change:transform,opacity}
+.ing .pic{height:clamp(96px,14vh,150px);display:flex;align-items:flex-end;justify-content:center;margin-bottom:10px}
+.ing .pic img{max-height:100%;width:auto;filter:drop-shadow(0 16px 18px rgba(16,53,35,.22))}
+.ing b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(22px,2vw,28px);line-height:1.1}
+.ing small{display:block;font-size:14px;color:var(--muted);line-height:1.45;margin-top:4px}
+.ing .n{display:inline-block;font-size:13px;color:var(--leaf);font-weight:600;margin-bottom:2px}
+.ostep{position:absolute;right:clamp(14px,3vw,40px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:3}
+.ostep i{width:7px;height:7px;border-radius:50%;background:rgba(16,53,35,.2);transition:background .5s,transform .5s}
+.ostep i.on{background:var(--leaf);transform:scale(1.5)}
+@media (max-width:820px){.orbit{height:220vh}.orbit-head{top:86px}.orbit-head h2{font-size:30px}.orbit-center{top:36%}#slotOrbit{width:30vw}.ing{width:40vw}.ing .pic{height:8.5vh;margin-bottom:4px}.ing b{font-size:20px}.ing small{font-size:12.5px}.ostep{display:none}.bigword{font-size:44vw}}
+</style>
+<section class="orbit" id="ingredients" aria-labelledby="orbitTitle">
+  <div class="orbit-sticky">
+    <div class="orbit-head">
+      <div class="eyebrow">Clear Skin Balm, 30 ml</div>
+      <h2 id="orbitTitle">The ingredients that matter.<br><i>Nothing hidden.</i></h2>
+    </div>
+    <div class="orbit-center"><div class="slot" id="slotOrbit" aria-hidden="true"></div></div>
+    <div class="ing"><div class="pic"><img src="images/i_aloe.webp" alt="" loading="lazy"></div><span class="n">01</span><b>Aloe vera</b><small>Light and cooling, straight from the leaf.</small></div>
+    <div class="ing"><div class="pic"><img src="images/i_wax.webp" alt="" loading="lazy"></div><span class="n">02</span><b>Beeswax</b><small>The base of grandmother's balms.</small></div>
+    <div class="ing"><div class="pic"><img src="images/i_olive.webp" alt="" loading="lazy"></div><span class="n">04</span><b>Olive oil</b><small>Soft, everyday nourishment.</small></div>
+    <div class="ing"><div class="pic"><img src="images/i_cocoa.webp" alt="" loading="lazy"></div><span class="n">03</span><b>Cocoa butter</b><small>Rich, slow-melting care for dry skin.</small></div>
+    <div class="ostep" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- COLLECTION: pinned horizontal lineup -->
+<style>
+.lineup{position:relative;z-index:33;margin-top:-100vh;height:calc(var(--n,5) * 64vh + 36vh);background:var(--forest);border-radius:28px 28px 0 0;box-shadow:0 -30px 60px rgba(16,53,35,.14)}
+.ln-sticky{border-radius:inherit}
+.ln-sticky{position:sticky;top:0;height:100svh;overflow:hidden}
+.ln-track{display:flex;height:100%;will-change:transform}
+.panel{position:relative;flex:none;width:100vw;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.8fr);align-items:center;gap:clamp(16px,3vw,48px);padding:110px clamp(20px,5vw,80px) 140px;overflow:hidden}
+.panel .name-bg{position:absolute;left:50%;top:50%;white-space:nowrap;font-family:var(--serif);font-weight:500;font-style:italic;font-size:19vw;line-height:1;color:rgba(255,255,255,.34);transform:translate(-50%,-55%);pointer-events:none;user-select:none}
+.panel .info{position:relative;z-index:2}
+.panel .info .eyebrow,.lineup .eyebrow{color:var(--forest)}
+.panel .name-bg{display:none!important}
+.panel h3{font-size:clamp(40px,4.4vw,66px);margin:12px 0 14px}
+.panel p{font-size:16.5px;color:#1E2A22;max-width:380px;margin:0 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{font-size:13.5px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.6);border:1px solid rgba(16,53,35,.14)}
+.price{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.price .sz{font-size:14px;color:var(--muted)}
+.pr-tag{font-weight:600;color:var(--forest)}
+.panel .prod{position:relative;z-index:2;justify-self:center;width:min(100%,430px);will-change:transform}
+.panel .prod.tall{width:min(42%,170px)}
+.panel .prod .halo{position:absolute;inset:-12%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.7),transparent);z-index:-1}
+.panel .card{position:relative;z-index:2;justify-self:end;width:min(100%,300px);aspect-ratio:4/5;border-radius:200px 200px 14px 14px;overflow:hidden;box-shadow:0 30px 60px rgba(16,53,35,.2);will-change:transform}
+.panel .card .sw{will-change:transform}
+.ln-ui{position:absolute;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 clamp(20px,5vw,80px) 26px}
+.ln-nav{display:flex;gap:10px;list-style:none;margin:0;padding:0}
+.ln-nav button{width:64px;height:64px;border-radius:16px;border:1px solid rgba(16,53,35,.18);background:rgba(255,255,255,.55);display:grid;place-items:center;padding:6px;transition:transform .5s var(--ease),background .5s,border-color .5s}
+.ln-nav button:hover{transform:translateY(-4px)}
+.ln-nav button[aria-current="true"]{background:#fff;border-color:var(--forest)}
+.ln-nav .pack{width:100%}
+.ln-nav button{overflow:hidden}.ln-nav .pack.tall{width:24%}
+.ln-count{font-family:var(--serif);font-size:24px;color:var(--forest);display:flex;align-items:center;gap:14px}
+.ln-bar{width:120px;height:2px;background:rgba(16,53,35,.18)}.ln-bar i{display:block;height:100%;background:var(--forest);transform-origin:left}
+.ln-head{position:absolute;top:96px;left:clamp(20px,5vw,80px);z-index:5;color:var(--forest)}
+.ln-head .eyebrow{color:var(--forest);opacity:.8}
+@media (max-width:900px){
+  .panel{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:10px;padding:120px 22px 120px;text-align:left}
+  .panel .prod{order:-1;width:min(56vw,250px)}.panel .prod.tall{width:22vw}
+  .panel .card{display:none}
+  .panel h3{font-size:36px;margin:6px 0 8px}
+  .panel p{font-size:15px;margin-bottom:12px}
+  .chips{margin-bottom:14px}.chips li{font-size:12.5px;padding:5px 11px}
+  .panel .name-bg{font-size:30vw;top:34%}
+  .ln-nav button{width:52px;height:52px;border-radius:12px}
+  .ln-count .ln-bar{display:none}
+  .ln-head{top:88px}
+}
+</style>
+<section class="lineup" id="collection" aria-labelledby="colTitle">
+  <div class="ln-sticky">
+    <div class="ln-head"><div class="eyebrow">The collection</div><h2 id="colTitle" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">The collection</h2></div>
+    <div class="ln-track" id="track"></div>
+    <div class="ln-ui">
+      <ul class="ln-nav" id="lnNav" aria-label="Jump to a product"></ul>
+      <div class="ln-count"><span id="lnNum">01</span><span class="ln-bar"><i id="lnBar"></i></span><span>05</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<style>
+.story{position:relative;padding:clamp(100px,13vw,170px) 0;background:var(--paper);overflow:hidden}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center}
+.fan{position:relative;height:clamp(420px,46vw,600px)}
+.ph{position:absolute;margin:0;width:56%;background:#fff;padding:10px 10px 38px;border-radius:4px;box-shadow:0 30px 50px rgba(16,53,35,.18),0 2px 6px rgba(16,53,35,.08);will-change:transform}
+.ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px}
+.f1{left:4%;top:8%}.f2{left:24%;top:2%;z-index:2}.f3{left:42%;top:14%;z-index:3}
+.fan-cap{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:13.5px;color:var(--muted);margin:0}
+.story h2 .ln{display:block;overflow:hidden;padding:0 .15em .3em 0;margin-bottom:-.24em}
+.story h2 .ln span{display:block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.story h2 .ln:nth-child(2) span{transition-delay:.08s}.story h2 .ln:nth-child(3) span{transition-delay:.16s;color:var(--leaf)}
+.story h2.in .ln span{transform:none}
+.story h2{margin:16px 0 28px;font-size:clamp(40px,4.6vw,66px)}
+.story p{font-size:17px;color:#22302A;max-width:480px;margin:0 0 18px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;padding-top:28px;border-top:1px solid rgba(16,53,35,.15)}
+.facts b{display:block;font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.1;color:var(--forest)}
+.facts span{font-size:14px;color:var(--muted)}
+@media (max-width:820px){.story .wrap{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+</style>
+<section class="story" id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="fan" id="collage">
+      <figure class="ph f1"><img src="images/real1.webp" alt="An earlier Usuli tin held in a hand" loading="lazy"></figure>
+      <figure class="ph f2"><img src="images/real2en.webp" alt="A hand holding an earlier Usuli tin" loading="lazy"></figure>
+      <figure class="ph f3"><img src="images/real4.webp" alt="An earlier Usuli jar with a lilac paper lid, by the water" loading="lazy"></figure>
+      <p class="fan-cap">Usuli's own photos, before the rebrand</p>
+    </div>
+    <div>
+      <div class="eyebrow rv">Our story</div>
+      <h2 id="storyTitle" class="lines"><span class="ln"><span>A grandmother's recipes,</span></span><span class="ln"><span>made by her</span></span><span class="ln"><span><i>granddaughters.</i></span></span></h2>
+      <p class="rv">For years, people in Racha came to our grandmother for the creams she made by hand. During the pandemic, Khatia and Nani turned her recipes into Usuli.</p>
+      <p class="rv">Every cream is still made by hand, with ingredients found in Racha.</p>
+      <div class="facts rv"><div><b>Khatia &amp; Nani</b><span>The founders, and the hands behind every batch</span></div><div><b>Oni &amp; Tbilisi</b><span>ETHNOoni in Oni, Ventilator in Tbilisi</span></div><div><b>Five recipes</b><span>Two balms, a day cream, a body oil and a coffee scrub</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RACHA: expanding window -->
+<style>
+.racha{position:relative;height:135vh;background:var(--paper)}
+.r-sticky{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.r-bg{position:absolute;inset:0;z-index:1}
+.r-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:opacity}
+.r-bg .soft{filter:blur(10px) saturate(1.2);transform:scale(1.12)}
+.r-bg .sharp{filter:saturate(1.08) brightness(1.02);will-change:opacity,transform}
+.r-sun{position:absolute;left:0;right:0;top:0;height:250%;z-index:2;pointer-events:none;will-change:transform;
+  background:linear-gradient(180deg,rgba(246,245,238,0) 0%,rgba(246,245,238,.55) 14%,var(--paper) 30%,var(--paper) 100%)}
+body.rm .r-sun{display:none}
+.r-top{position:absolute;left:0;right:0;top:0;height:30%;z-index:2;pointer-events:none;background:linear-gradient(180deg,var(--paper),rgba(246,245,238,0))}
+.r-shade{position:absolute;inset:0;z-index:2;opacity:0;background:radial-gradient(ellipse 70% 60% at 50% 55%,rgba(8,26,16,.55),rgba(8,26,16,.22) 75%),linear-gradient(180deg,rgba(8,26,16,.1),rgba(8,26,16,.35));pointer-events:none;will-change:opacity}
+.r-text{position:absolute;inset:0;z-index:3;text-align:center;padding:74px 20px 0;pointer-events:none}
+.r-head{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);will-change:transform;color:var(--forest)}
+.r-head .eyebrow{margin-bottom:18px;color:inherit}
+.r-head h2{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(56px,9vw,150px);line-height:.95;color:inherit}
+.r-head h2 span{display:block}.r-head h2 i{color:var(--ri,var(--leaf))}
+.r-desc{position:absolute;left:50%;top:calc(50% + clamp(36px,6vh,64px));width:min(560px,88vw);transform:translateX(-50%);color:#fff;opacity:0;will-change:opacity,transform;text-shadow:0 1px 18px rgba(0,0,0,.25)}
+.r-desc h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.8vw,40px);line-height:1.15;margin:0 0 10px;color:#fff}
+.r-desc p{margin:0;font-size:18px;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.r-desc::before{content:"";position:absolute;inset:-40px -60px;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(8,26,16,.55),rgba(8,26,16,0));pointer-events:none}
+</style>
+<section class="racha" id="racha" aria-labelledby="rachaTitle">
+  <div class="r-sticky">
+    <div class="r-bg"><img class="soft" id="rSoft" src="images/meadow_soft.webp" alt=""><img class="sharp" id="rSharp" src="images/meadow.webp" srcset="images/meadow-640.webp 640w, images/meadow.webp 1536w" sizes="(max-width:820px) 100vw, 60vw" alt="A mountain meadow of wild herbs in Racha"></div>
+    <div class="r-sun" id="rSun"></div><div class="r-top" id="rTop"></div><div class="r-shade" id="rShade"></div>
+    <div class="r-text">
+      <div class="r-head" id="rHead"><div class="eyebrow">Racha, Georgia</div><h2><span>Where our</span><span><i>plants grow</i></span></h2></div>
+      <div class="r-desc" id="rDesc"><h3 id="rachaTitle">Racha, in the mountains of western Georgia.</h3><p>A remote region of long winters and wild herbs, around Oni and Ambrolauri.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<style>
+.inside{background:var(--paper);padding:clamp(90px,12vw,150px) 0}
+.inside .head{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-bottom:36px}
+.inside .head>div:first-child{width:100%}
+.row-alt span{opacity:0;transform:translateY(16px);filter:blur(4px);animation:li .9s cubic-bezier(.16,1,.3,1) forwards}.row-alt span:nth-child(2){animation-delay:.08s}.row-alt span:nth-child(3){animation-delay:.16s}.row-alt span:nth-child(4){animation-delay:.24s}
+@media (max-width:700px){.tabs{flex-wrap:nowrap!important;overflow-x:auto;max-width:calc(100% + 20px);margin-right:-20px;padding-right:44px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent)}.tabs::-webkit-scrollbar{display:none}.tabs button{flex:none}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs{position:relative;padding:5px;border-radius:99px;background:rgba(16,53,35,.06);gap:2px!important;isolation:isolate}
+.tabs button{position:relative;z-index:1;min-height:46px;padding:0 20px;border-radius:99px;border:0;background:transparent;font-size:14.5px;color:var(--muted);transition:color .7s var(--ease)}
+.tabs button:hover{color:var(--forest)}
+.tabs button[aria-selected="true"]{color:var(--paper)}
+.tab-ind{position:absolute;z-index:0;top:0;left:0;width:0;height:0;border-radius:99px;background:var(--forest);box-shadow:0 8px 20px rgba(16,53,35,.22);transition:transform .8s cubic-bezier(.65,0,.15,1),width .8s cubic-bezier(.65,0,.15,1),height .8s}
+#insideTitle{position:relative;overflow:hidden;padding-bottom:.08em}
+#insideTitle .nmv{display:block;transition:transform 1s cubic-bezier(.65,0,.15,1),opacity 1s var(--ease),filter 1s}
+#insideTitle .nmv.out{position:absolute;left:0;top:0;transform:translateY(-100%);opacity:0;filter:blur(6px)}
+#insideTitle .nmv.pre{transform:translateY(100%);opacity:0;transition:none}
+.inside-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(20px,3vw,40px);align-items:stretch;margin-bottom:clamp(26px,3vw,40px)}
+.use{border-radius:12px;background:var(--linen);padding:clamp(22px,2.6vw,34px);display:flex;flex-direction:column;justify-content:center}
+.use h4{margin:0 0 12px;font-size:13px;letter-spacing:.06em;font-weight:600;color:var(--leaf)}
+.use p{margin:0;font-family:var(--serif);font-size:clamp(22px,1.9vw,27px);line-height:1.3;color:var(--forest);transition:opacity .35s var(--ease)}
+.use p.fading{opacity:0}
+.formnote{margin:22px 0 0;font-size:14px;color:var(--muted)}
+.scene{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:4/5;background:var(--linen)}
+.sw{position:absolute;inset:0;container-type:inline-size}
+.sw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene .sw,.row-img img{transition:opacity 1.3s var(--ease),transform 2.2s cubic-bezier(.16,1,.3,1),filter 1.3s var(--ease)}
+.scene .sw.pre,.row-img img.pre{opacity:0;transform:scale(1.09);filter:blur(14px);transition:none}
+.scene .sw.out,.row-img img.out{opacity:0;transform:scale(.97);filter:blur(8px)}
+.scene .sw .sl{transition:opacity .9s var(--ease) .6s}.scene .sw.pre .sl{opacity:0}
+.sl{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--forest);line-height:1;pointer-events:none}
+.sl .mk{width:22%;height:auto;aspect-ratio:100/112}
+.sl .wm{font-family:var(--serif);font-weight:500;letter-spacing:.3em;margin-right:-.3em;font-size:var(--f,2.2cqw);margin-top:.4em}
+.sl .nm{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:calc(var(--f,2.2cqw)*.42);margin-top:.6em}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+.notes{display:flex;flex-direction:column;gap:26px}
+.row-img{position:relative;border-radius:12px;overflow:hidden;background:#F4F1E8;aspect-ratio:1200/534}
+.row-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.row-alt{position:absolute;inset:0;display:none;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;font-family:var(--serif);font-size:clamp(20px,2.2vw,30px);font-style:italic;color:var(--forest);background:#EFE8DC}
+.row-img.noimg .row-alt{display:grid}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(16,53,35,.18)}
+.cols div{padding:20px 20px 4px 0}.cols div+div{padding-left:20px;border-left:1px solid rgba(16,53,35,.18)}
+.cols h4{margin:0 0 12px;font-size:13px;letter-spacing:.06em;font-weight:600;color:var(--leaf)}
+.cols ul{list-style:none;margin:0;padding:0;font-size:15.5px;line-height:1.9}
+.cols{transition:opacity .35s var(--ease)}.cols.fading{opacity:0}
+.cols h4,.cols li{opacity:0;transform:translateY(16px);filter:blur(4px);animation:li .9s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes li{to{opacity:1;transform:none;filter:none}}
+@media (max-width:820px){.inside-grid{grid-template-columns:1fr;gap:14px}.use p{font-size:21px}.cols{grid-template-columns:1fr}.cols div+div{padding-left:0;border-left:0;border-top:1px solid rgba(16,53,35,.12)}}
+</style>
+<section class="letter" id="letter" aria-labelledby="letterTitle">
+  <div class="wrap letter-in">
+    <div class="letter-copy rv">
+      <div class="eyebrow">The Racha letter</div>
+      <h2 id="letterTitle">Hear from the mountains, <i>once a month.</i></h2>
+      <ul class="perks">
+        <li><b>10% off</b> on your first order</li>
+        <li><b>First word</b> on small seasonal batches, before they sell out</li>
+        <li><b>A short note</b> from Khatia and Nani on what's growing in Racha</li>
+      </ul>
+    </div>
+    <form class="letter-form rv" id="letterForm" novalidate>
+      <label for="lName">First name <span>(optional)</span></label>
+      <input id="lName" type="text" autocomplete="given-name" placeholder="Nino">
+      <label for="lEmail">Email</label>
+      <input id="lEmail" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="lMsg">
+      <p id="lMsg" role="status" aria-live="polite"></p>
+      <label class="consent"><input type="checkbox" id="lConsent"> Yes, send me the Racha letter. One email a month, unsubscribe any time.</label>
+      <button class="btn magnet" type="submit">Join and get 10% off</button>
+    </form>
+    <div class="letter-done" id="letterDone" hidden>
+      <div class="eyebrow">You're in</div>
+      <h3>Welcome to the Racha letter<span id="lHi"></span>.</h3>
+      <p>Your 10% code for the first order:</p>
+      <button class="code" type="button" id="lCode" aria-label="Copy the code RACHA10">RACHA10 <small>Copy</small></button>
+      <p class="small">It's also on its way to your inbox.</p>
+    </div>
+  </div>
+</section>
+<style>
+.letter{background:var(--linen);padding:clamp(70px,9vw,130px) 0}
+.letter-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,6vw,90px);align-items:center}
+.letter h2{font-size:clamp(40px,4.6vw,68px);margin:14px 0 26px;color:var(--forest);line-height:1}.letter h2 i{color:var(--leaf)}
+.perks{list-style:none;margin:0;padding:0}.perks li{padding:14px 0;border-top:1px solid rgba(16,53,35,.12);font-size:17px;color:#22302A}.perks b{color:var(--forest)}
+.letter-form{background:var(--paper);border-radius:18px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:8px;box-shadow:0 30px 60px -40px rgba(16,53,35,.35)}
+.letter-form label{font-size:14px;font-weight:600;color:var(--forest);margin-top:8px}.letter-form label span{font-weight:400;color:var(--muted)}
+.letter-form input[type=text],.letter-form input[type=email]{min-height:52px;border-radius:12px;border:1px solid #B9C4B6;background:#fff;padding:0 16px;font:16px var(--sans);color:var(--ink)}
+.letter-form input:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+.letter-form input[aria-invalid=true]{border-color:#B3261E}
+.letter-form .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:#2C3830;margin:12px 0 8px;line-height:1.45}
+.letter-form .consent input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--forest);flex:none}
+.letter-form .btn{justify-content:center;width:100%}
+#lMsg{min-height:0;margin:2px 0 0;font-size:14px;color:#B3261E}#lMsg:empty{display:none}
+.letter-form input[aria-invalid=true]{border-color:#B3261E!important;box-shadow:0 0 0 1px #B3261E}
+[hidden]{display:none!important}
+.letter-done{background:var(--paper);border-radius:18px;padding:clamp(28px,3vw,44px);text-align:center}
+.letter-done h3{font-family:var(--serif);font-weight:400;font-size:34px;color:var(--forest);margin:10px 0}
+.code{font:600 22px var(--sans);letter-spacing:.14em;color:var(--forest);background:#fff;border:1.5px dashed var(--leaf);border-radius:12px;padding:14px 22px;margin:8px 0 6px;cursor:pointer}
+.code small{font-size:12px;letter-spacing:.04em;color:var(--leaf);margin-left:8px;font-weight:600}
+.letter-done .small{font-size:14px;color:var(--muted)}
+@media (max-width:820px){.letter-in{grid-template-columns:1fr}.letter h2{font-size:38px}}
+</style>
+<section class="inside" id="inside" aria-labelledby="insideTitle">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow rv">What's inside</div><h2 id="insideTitle" class="rv"><span class="nmv">Clear Skin Balm</span></h2></div><div class="tabs rv" role="tablist" aria-label="Choose a product" id="tabs"></div></div>
+    <div class="inside-grid">
+      <div class="row-img rv" id="rowWrap"><div class="row-alt" id="rowAlt"></div></div>
+      <div class="use rv"><h4>How to use</h4><p id="useTxt"></p></div>
+    </div>
+    <div class="cols" id="cols"></div>
+    <p class="formnote">Proposed reformulation, pending Usuli's formulator: spermaceti is replaced by cetyl esters, and no medicines are added.</p>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<style>
+footer{background:var(--forest);color:#E4EBE1;overflow:hidden}
+.f-close{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:30px;padding-top:clamp(90px,11vw,140px);padding-bottom:60px;border-bottom:1px solid rgba(228,235,225,.14)}
+.f-close h2{color:var(--paper);font-size:clamp(44px,6vw,92px)}.f-close h2 i{color:var(--lime)}
+.f-cols{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:40px;padding-top:50px;padding-bottom:20px}
+footer h4{margin:0 0 14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--lime)}
+footer p{margin:0 0 14px;font-size:15.5px;line-height:1.6}footer b{font-weight:500;color:#fff}
+footer a{color:#fff;text-underline-offset:4px}
+.news{display:flex;gap:8px;flex-wrap:wrap}
+.news label{display:block;width:100%;font-size:15px;margin-bottom:6px}
+.news input{flex:1;min-width:0;min-height:54px;padding:0 20px;border-radius:99px;border:1px solid #4E6F5B;background:transparent;color:#fff;font:16px var(--sans)}
+.news input::placeholder{color:#A6BAA9}
+.giant{display:flex;align-items:center;justify-content:center;gap:3vw;padding:40px 20px 50px;color:var(--paper)}
+.giant svg{width:13vw;height:5.2vw;--sprig:var(--lime);transform:translateY(30%);opacity:0;transition:transform 1.2s var(--ease),opacity 1.2s;flex:none}
+.giant .w{display:flex;overflow:hidden;font-family:var(--serif);font-weight:300;font-size:15vw;letter-spacing:.14em;line-height:1;margin-right:-.14em}
+.giant .w span{display:block;transform:translateY(105%);transition:transform 1.2s var(--ease)}
+.giant.in .w span{transform:none}.giant.in svg{transform:none;opacity:1}
+.legal{border-top:1px solid rgba(228,235,225,.15);padding:22px 0 28px;font-size:13px;color:#A6BAA9}
+.legal .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media (max-width:820px){.f-cols{grid-template-columns:1fr}}
+</style>
+<footer id="stockists">
+  <div class="wrap f-close">
+    <h2 class="rv">From Racha,<br><i>by hand.</i></h2>
+    <a class="btn light magnet rv" href="#collection">Shop the collection <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="wrap f-cols">
+    <div><h4>Where to buy</h4><p><b>ETHNOoni store</b><br>Oni, Racha</p><p><b>Ventilator concept store</b><br>Tbilisi</p></div>
+    <div><h4>Follow</h4><p><a href="https://www.instagram.com/usuli_skincare/" rel="noopener">Instagram @usuli_skincare</a><br>New batches, real hands, real Racha.</p></div>
+    <form class="news" id="news" novalidate><h4 style="width:100%">The Racha letter</h4><label for="email">10% off your first order, and first word on seasonal batches.</label><input id="email" type="email" placeholder="Your email" autocomplete="email" required><button class="btn light" type="submit">Join</button><p id="newsMsg" role="status" style="width:100%;font-size:14px;color:#C6D3C4"></p></form>
+  </div>
+  <div class="giant" id="giant" aria-hidden="true"><svg><use href="#mark"/></svg><div class="w"><span style="transition-delay:.05s">U</span><span style="transition-delay:.12s">S</span><span style="transition-delay:.19s">U</span><span style="transition-delay:.26s">L</span><span style="transition-delay:.33s">I</span></div></div>
+  <div class="legal"><div class="wrap"><span>Concept website by Maryam Özel. Not affiliated with Usuli. Product scenes are AI-generated; ingredients come from Usuli's own labels. Prices are samples. No SPF is claimed until lab-tested to ISO 24444. Ingredient lists show a proposed reformulation, pending Usuli's formulator. <a href="#case" id="caseLink">About this concept</a> · <a href="brandbook/Usuli-brand-book.pdf" target="_blank" rel="noopener">Brand book</a></span><span>© 2026</span></div></div>
+</footer>
+
+<!-- shared label + misc styles -->
+<style>
+.pack{position:relative;container-type:inline-size}
+.pack img{width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.label{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--forest);pointer-events:none;line-height:1.05}
+.label .mk{width:15cqw;height:17cqw;margin-bottom:.6cqw}
+.label .wm{font-family:var(--serif);font-weight:500;font-size:7.4cqw;letter-spacing:.3em;margin-right:-.3em;text-transform:uppercase;line-height:1}
+.label .nm{font-family:var(--sans);font-weight:600;font-size:3.1cqw;letter-spacing:.16em;text-transform:uppercase;margin-top:1.8cqw}
+.label .ml{font-family:var(--sans);font-size:2.5cqw;letter-spacing:.1em;margin-top:1.4cqw;color:#55625A}
+.label .lig{font-size:2.3cqw;line-height:1.35;max-width:80%;margin-top:1.4cqw;color:#3f4b40}
+.label.tin{transform:scaleY(.84) skewX(-2deg)}
+.label.bottle{padding:0 4cqw;overflow:hidden}.label.bottle .mk{width:28cqw;height:31cqw}.label.bottle .wm{font-size:9.6cqw;letter-spacing:.2em;margin-right:-.2em}.label.bottle .nm{font-size:5.4cqw;letter-spacing:.08em;margin-top:4cqw}.label.bottle .lig{font-size:4.6cqw;max-width:90%;margin-top:3.5cqw}.label.bottle .ml{font-size:5cqw;margin-top:3.5cqw}
+.label.jar{flex-direction:row;gap:5cqw}.label.jar .col{display:flex;flex-direction:column;align-items:center}
+.label.jar .mk{width:12cqw;height:13.5cqw;margin:0}.label.jar .wm{font-size:6.4cqw}.label.jar .nm{font-size:2.7cqw;margin-top:0}.label.jar .lig{font-size:2cqw;max-width:34cqw;margin-top:1.2cqw;text-align:left}.label.jar .ml{font-size:2.2cqw;margin-top:1.2cqw}
+.label,.sl{gap:0}
+.label .wm{font-size:8.2cqw;letter-spacing:.34em;margin-right:-.34em;font-weight:500}
+.label .rule,.sl .rule{display:block;width:6cqw;height:1px;background:currentColor;opacity:.45;margin:2.4cqw 0}
+.label .nm{font-family:var(--serif);font-weight:400;font-style:italic;font-size:4.6cqw;letter-spacing:0;text-transform:none;margin:0}
+.label.bottle,.label.jar{flex-direction:column;padding:0;gap:0}
+.label.bottle .wm{font-size:10cqw;letter-spacing:.24em;margin-right:-.24em}.label.bottle .rule{width:12cqw;margin:5cqw 0}.label.bottle .nm{font-size:9cqw;line-height:1.1;font-weight:400;letter-spacing:0;margin:0}
+.label.jar .wm{font-size:7cqw}.label.jar .rule{width:6cqw;margin:2.4cqw 0}.label.jar .nm{font-size:4.4cqw;margin:0}
+.sl .wm{margin-top:0}.sl .rule{width:3em;margin:.7em 0;font-size:var(--f)}
+.sl .nm{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:0;text-transform:none;font-size:calc(var(--f,2.2cqw)*.75);margin:0}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:24px;z-index:90;transform:translate(-50%,30px);opacity:0;background:var(--forest);color:var(--paper);padding:14px 22px;border-radius:99px;font-size:14.5px;transition:.5s var(--ease);pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.flyer{position:fixed;z-index:95;pointer-events:none;width:70px}
+body.rm .traveler{display:none}
+body.rm .rv,body.rm .story h2 .ln span,body.rm .hero h1 .l span{opacity:1;transform:none}
+body.rm .ing{opacity:1}
+</style>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<style>
+.scrim{position:fixed;inset:0;z-index:110;background:rgba(16,32,24,.38);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .6s var(--ease),visibility .6s}
+.scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:120;width:min(440px,100vw);background:var(--paper);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .75s cubic-bezier(.65,0,.15,1);box-shadow:-30px 0 60px rgba(16,53,35,.16)}
+.drawer.open{transform:none}
+.dr-head{display:flex;align-items:center;justify-content:space-between;padding:22px 26px;border-bottom:1px solid rgba(16,53,35,.1)}
+.dr-head h2{font-size:32px}
+.x{width:46px;height:46px;border-radius:50%;border:1px solid rgba(16,53,35,.2);background:transparent;display:grid;place-items:center}
+.dr-body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:8px 26px}
+.line{display:grid;grid-template-columns:76px 1fr auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(16,53,35,.08);animation:li .6s cubic-bezier(.16,1,.3,1)}
+.line .th{width:76px;height:76px;border-radius:12px;background:var(--linen);display:grid;place-items:center;padding:6px}
+.line .th img{max-height:64px;width:auto}
+.line b{display:block;font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.1}
+.line small{color:var(--muted);font-size:13px}
+.qty{display:inline-flex;align-items:center;border:1px solid rgba(16,53,35,.2);border-radius:99px;margin-top:8px}
+.ship{display:flex;flex-direction:column;gap:6px;margin-top:10px}.ship label{font-size:13.5px;font-weight:600;color:var(--forest);margin-top:6px}
+.ship input{min-height:46px;border-radius:10px;border:1px solid #B9C4B6;background:#fff;padding:0 14px;font:16px var(--sans);color:var(--ink)}
+.ship input[aria-invalid=true]{border-color:#B3261E!important;box-shadow:0 0 0 1px #B3261E}.ship input:focus-visible{outline:2px solid var(--leaf);outline-offset:1px}
+.stp{margin:20px 0 4px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf)}.ship .err{min-height:18px;margin:4px 0 0;font-size:13.5px;color:#B3261E}
+.qty button{width:44px;height:44px;border:0;background:transparent;font-size:18px;border-radius:50%}
+.qty span{min-width:22px;text-align:center;font-size:14px}
+.line .pr{text-align:right;font-size:15px;white-space:nowrap}
+.line .rm{display:block;margin-top:4px;border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;padding:12px 0;min-height:44px}
+.empty{text-align:center;padding:70px 10px;color:var(--muted)}
+.empty b{display:block;font-family:var(--serif);font-weight:300;font-size:34px;color:var(--forest);margin-bottom:10px}
+.dr-foot{padding:20px 26px 26px;border-top:1px solid rgba(16,53,35,.1);background:var(--linen)}
+.sum{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+.sum.total{font-size:19px;font-weight:600;margin:10px 0 16px}
+.dr-foot .btn{width:100%}
+.note{font-size:12px;color:var(--muted);margin:12px 0 0;text-align:center}
+.pay{display:grid;gap:10px;margin:6px 0 16px}
+.pay label{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 16px;border:1px solid rgba(16,53,35,.2);border-radius:14px;background:var(--paper);font-size:15px;cursor:pointer}
+.pay input{accent-color:var(--forest);width:18px;height:18px}
+.pay small{margin-left:auto;color:var(--muted);font-size:12.5px}
+.back{border:0;background:none;color:var(--muted);text-decoration:underline;font-size:14px;padding:10px 0;margin-top:6px}
+.done{text-align:center;padding:50px 10px}
+.done b{display:block;font-family:var(--serif);font-weight:300;font-size:38px;color:var(--forest)}
+</style>
+<style>
+.case{position:fixed;inset:0;z-index:130;background:var(--paper);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease),visibility .6s}
+.case.open{opacity:1;visibility:visible;transform:none}
+.case-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(20px,4vw,44px);background:rgba(246,245,238,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(16,53,35,.08)}
+.case-bar b{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--forest)}
+.case-in{max-width:980px;margin:0 auto;padding:clamp(40px,6vw,80px) clamp(20px,4vw,44px) 100px}
+.case h2{font-size:clamp(44px,6vw,84px);margin:14px 0 22px;color:var(--forest)}.case h2 i{color:var(--leaf)}
+.case .lead{font-size:20px;line-height:1.55;color:#22302A;max-width:720px;margin:0 0 50px}
+.case h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,38px);color:var(--forest);margin:56px 0 16px}
+.case p,.case li{font-size:17px;line-height:1.65;color:#22302A}
+.case ul{padding-left:20px;margin:0}.case li{margin-bottom:8px}
+.case .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.case .ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:10px}
+.case figure{margin:0}.case figure .im{border-radius:12px;overflow:hidden;background:var(--linen);aspect-ratio:1;display:grid;place-items:center}
+.case figure img{width:100%;height:100%;object-fit:cover}
+.case figure.new .im{background:#E9EEE2;padding:8%}.case figure.new img{object-fit:contain}
+.case figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.case .tag{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--leaf);margin-bottom:6px}
+.case .notes{background:var(--linen);border-radius:14px;padding:26px 28px}
+.case .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+@media (max-width:760px){.case .two,.case .ba{grid-template-columns:1fr}}
+</style>
+<section class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" aria-hidden="true" data-lenis-prevent>
+  <div class="case-bar"><b>About this concept</b><button class="x" type="button" id="caseClose" aria-label="Close and return to the shop"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+  <div class="case-in">
+    <div class="eyebrow">Case study · self-initiated rebrand</div>
+    <h2 id="caseTitle">Usuli, <i>rebranded.</i></h2>
+    <p class="lead">Usuli is a small Georgian skincare brand: two granddaughters, Khatia and Nani, making their grandmother's balms by hand in Racha. I redesigned the packaging, the brand system and the online shop as a self-initiated concept, to show how a tiny, genuine brand could look as considered as its story.</p>
+
+    <h3>The brief I set myself</h3>
+    <p>Keep everything that makes Usuli real (the recipes, the hands, the place) and fix what hides it: give the products one clear look, tell the Racha story properly, and make buying online simple.</p>
+
+    <h3>What the audit found</h3>
+    <div class="two">
+      <ul><li><b>No working shop.</b> usuli.ge was offline; Instagram was the only place to see the products.</li><li><b>Packaging without a system.</b> Different tins, plastic bottles and label styles, with no shared colours or logo use.</li></ul>
+      <ul><li><b>The best story was buried.</b> Racha, the grandmother and the founders only came through in captions.</li><li><b>Claims that need care.</b> Some product names and ingredients would not pass cosmetics rules in the EU (see notes below).</li></ul>
+    </div>
+
+    <h3>Key decisions</h3>
+    <ul>
+      <li><b>Tins over plastic.</b> Reusable metal tins in three colours replace the mixed containers. They feel more like a family recipe and less like a pharmacy.</li>
+      <li><b>One symbol.</b> A valley mark (two peaks holding a U, for Usuli) replaces three earlier logos, so the labels, the favicon and the website all share it.</li>
+      <li><b>One label system.</b> The mark, the spaced USULI wordmark and the product name in italic, framed by a thin band in each product's colour.</li>
+      <li><b>A colour per product.</b> Sage, rose, saffron, amber and coffee carry from the tin to the shop page, so each product is easy to recognise.</li>
+      <li><b>Made for a global audience.</b> Plain English on every label and page, with prices in euros, so the brand can travel beyond Georgia.</li>
+      <li><b>Lead with the place.</b> The site is built around Racha and the people: the travelling tin, the real Instagram photos and the mountain meadow.</li>
+    </ul>
+
+    <h3>Before and after</h3>
+    <div class="ba">
+      <figure><div class="im"><img src="images/real1.webp" alt="The original Usuli tin, teal with a printed sticker, held in a hand" loading="lazy"></div><figcaption>Before: the current tin, from @usuli_skincare</figcaption></figure>
+      <figure class="new"><div class="im"><img src="images/p1.webp" srcset="images/p1-640.webp 640w, images/p1.webp 1120w" sizes="(max-width:820px) 100vw, 60vw" alt="The redesigned sage Clear Skin Balm tin" loading="lazy"></div><figcaption>After: the redesigned tin and label</figcaption></figure>
+      <figure><div class="im"><img src="images/real4.webp" alt="An earlier Usuli jar with a lilac paper lid" loading="lazy"></div><figcaption>Before: a jar with a paper lid and round sticker</figcaption></figure>
+      <figure class="new"><div class="im"><img src="images/p5.webp" srcset="images/p5-640.webp 640w, images/p5.webp 1120w" sizes="(max-width:820px) 100vw, 60vw" alt="The redesigned Coffee Scrub in an amber glass jar" loading="lazy"></div><figcaption>After: amber glass with the same label system</figcaption></figure>
+    </div>
+
+    <h3>Notes for the client</h3>
+    <div class="notes">
+      <ul>
+        <li><b>Antibiotics in the ingredient lists.</b> Usuli's labels list Levomycetin (chloramphenicol) and Streptocide. Both are medicines and are not allowed in cosmetics in the EU. I left them out of the shop and would raise them before any export.</li>
+        <li><b>Spermaceti.</b> Traditionally a whale product. The shop lists a proposed reformulation with cetyl esters instead; renaming alone is not enough, the formula must change.</li>
+        <li><b>Claims.</b> "Burn balm" and "calms breakouts" read as medical claims, so I used After-Sun Balm and cosmetic wording. A handmade cream can't promise an SPF without lab testing (ISO 24444), so "Daytime SPF 30" became Daytime Cream and the body oil's SPF 20 was dropped until tested.</li>
+        <li><b>Borax</b> is restricted in EU cosmetics and worth checking for the SPF cream.</li>
+      </ul>
+    </div>
+
+    <h3>The brand book</h3>
+    <p>The full identity in 31 pages: brand history, audit, market, customer journey, strategy, voice, logo exploration, colour, type, front and back labels, gift box, stationery, Instagram templates and the website.</p>
+    <div class="links"><a class="btn" href="brandbook/Usuli-brand-book.pdf" target="_blank" rel="noopener">Open the brand book (PDF)</a></div>
+    <p style="margin-top:40px;font-size:14px;color:var(--muted)">Concept by Maryam Özel. Not affiliated with Usuli. Product scenes are AI-generated; the before photos are Usuli's own.</p>
+  </div>
+</section>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle" aria-hidden="true">
+  <div class="dr-head"><h2 id="drTitle">Your basket</h2><button class="x" type="button" id="drClose" aria-label="Close basket"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+  <div class="dr-body" id="drBody" data-lenis-prevent></div>
+  <div class="dr-foot" id="drFoot"></div>
+</aside>
+
+<script>/* Lenis 1.3.30, MIT licence, darkroom.engineering */
+(function(){var e=`1.3.30`;function t(e,t,n){return Math.max(e,Math.min(t,n))}function n(e,t,n){return(1-n)*e+n*t}function r(e,t,r,i){return n(e,t,1-Math.exp(-r*i))}function i(e,t){return(e%t+t)%t}var a=class{isRunning=!1;value=0;from=0;to=0;currentTime=0;lerp;duration;easing;onUpdate;advance(e){if(!this.isRunning)return;let n=!1;if(this.duration&&this.easing){this.currentTime+=e;let r=t(0,this.currentTime/this.duration,1);n=r>=1;let i=n?1:this.easing(r);this.value=this.from+(this.to-this.from)*i}else this.lerp?(this.value=r(this.value,this.to,this.lerp*60,e),Math.abs(this.to-this.value)<.05&&(this.value=this.to,n=!0)):(this.value=this.to,n=!0);n&&this.stop(),this.onUpdate?.(this.value,n)}stop(){this.isRunning=!1}fromTo(e,t,{lerp:n,duration:r,easing:i,onStart:a,onUpdate:o}){this.from=this.value=e,this.to=t,this.lerp=n,this.duration=r,this.easing=i,this.currentTime=0,this.isRunning=!0,a?.(),this.onUpdate=o}};function o(e,t){let n;return function(...r){clearTimeout(n),n=setTimeout(()=>{n=void 0,e.apply(this,r)},t)}}var s=class{wrapper;content;width=0;height=0;scrollHeight=0;scrollWidth=0;debouncedResize;wrapperResizeObserver;contentResizeObserver;constructor(e,t,{autoResize:n=!0,debounce:r=250}={}){this.wrapper=e,this.content=t,n&&(this.debouncedResize=o(this.resize,r),this.wrapper instanceof Window?window.addEventListener(`resize`,this.debouncedResize):(this.wrapperResizeObserver=new ResizeObserver(this.debouncedResize),this.wrapperResizeObserver.observe(this.wrapper)),this.contentResizeObserver=new ResizeObserver(this.debouncedResize),this.contentResizeObserver.observe(this.content)),this.resize()}destroy(){this.wrapperResizeObserver?.disconnect(),this.contentResizeObserver?.disconnect(),this.wrapper===window&&this.debouncedResize&&window.removeEventListener(`resize`,this.debouncedResize)}resize=()=>{this.onWrapperResize(),this.onContentResize()};onWrapperResize=()=>{this.wrapper instanceof Window?(this.width=window.innerWidth,this.height=window.innerHeight):(this.width=this.wrapper.clientWidth,this.height=this.wrapper.clientHeight)};onContentResize=()=>{this.wrapper instanceof Window?(this.scrollHeight=this.content.scrollHeight,this.scrollWidth=this.content.scrollWidth):(this.scrollHeight=this.wrapper.scrollHeight,this.scrollWidth=this.wrapper.scrollWidth)};get limit(){return{x:this.scrollWidth-this.width,y:this.scrollHeight-this.height}}},c=class{events={};emit(e,...t){let n=this.events[e]||[];for(let e=0,r=n.length;e<r;e++)n[e]?.(...t)}on(e,t){return this.events[e]?this.events[e].push(t):this.events[e]=[t],()=>{this.events[e]=this.events[e]?.filter(e=>t!==e)}}off(e,t){this.events[e]=this.events[e]?.filter(e=>t!==e)}destroy(){this.events={}}};let l={passive:!1};function u(e,t){return e===1?16.666666666666668:e===2?t:1}var d=class{element;options;touchStart={x:0,y:0};lastDelta={x:0,y:0};window={width:0,height:0};emitter=new c;constructor(e,t={wheelMultiplier:1,touchMultiplier:1}){this.element=e,this.options=t,window.addEventListener(`resize`,this.onWindowResize),this.onWindowResize(),this.element.addEventListener(`wheel`,this.onWheel,l),this.element.addEventListener(`touchstart`,this.onTouchStart,l),this.element.addEventListener(`touchmove`,this.onTouchMove,l),this.element.addEventListener(`touchend`,this.onTouchEnd,l)}on(e,t){return this.emitter.on(e,t)}destroy(){this.emitter.destroy(),window.removeEventListener(`resize`,this.onWindowResize),this.element.removeEventListener(`wheel`,this.onWheel,l),this.element.removeEventListener(`touchstart`,this.onTouchStart,l),this.element.removeEventListener(`touchmove`,this.onTouchMove,l),this.element.removeEventListener(`touchend`,this.onTouchEnd,l)}onTouchStart=e=>{let{clientX:t,clientY:n}=e.targetTouches?e.targetTouches[0]:e;this.touchStart.x=t,this.touchStart.y=n,this.lastDelta={x:0,y:0},this.emitter.emit(`scroll`,{deltaX:0,deltaY:0,event:e})};onTouchMove=e=>{let{clientX:t,clientY:n}=e.targetTouches?e.targetTouches[0]:e,r=-(t-this.touchStart.x)*this.options.touchMultiplier,i=-(n-this.touchStart.y)*this.options.touchMultiplier;this.touchStart.x=t,this.touchStart.y=n,this.lastDelta={x:r,y:i},this.emitter.emit(`scroll`,{deltaX:r,deltaY:i,event:e})};onTouchEnd=e=>{this.emitter.emit(`scroll`,{deltaX:this.lastDelta.x,deltaY:this.lastDelta.y,event:e})};onWheel=e=>{let{deltaX:t,deltaY:n,deltaMode:r}=e,i=u(r,this.window.width),a=u(r,this.window.height);t*=i,n*=a,t*=this.options.wheelMultiplier,n*=this.options.wheelMultiplier,this.emitter.emit(`scroll`,{deltaX:t,deltaY:n,event:e})};onWindowResize=()=>{this.window={width:window.innerWidth,height:window.innerHeight}}};let f=e=>Math.min(1,1.001-2**(-10*e)),p=/* @__PURE__ */ new WeakMap;var m=class n{_isScrolling=!1;_isStopped=!1;_isLocked=!1;_isManuallyLocked=!1;_preventNextNativeScrollEvent=!1;_resetVelocityTimeout=null;_rafId=null;_isDraggingSelection=!1;nestedInstances=/* @__PURE__ */ new Set;_nestedSweepFrame=0;_adopter=null;reducedMotionMediaQuery=window.matchMedia(`(prefers-reduced-motion: reduce)`);isTouching;isIos;time=0;userData={};lastVelocity=0;velocity=0;direction=0;options;targetScroll;animatedScroll;animate=new a;emitter=new c;dimensions;virtualScroll;static get(e){return p.get(e)}constructor({wrapper:t=window,content:n=document.documentElement,eventsTarget:r=t,smoothWheel:i=!0,syncTouch:a=!1,syncTouchLerp:o=.075,touchInertiaExponent:c=1.7,duration:l,easing:u,lerp:m=.1,infinite:h=!1,orientation:g=`vertical`,gestureOrientation:_=g===`horizontal`?`both`:`vertical`,touchMultiplier:v=1,wheelMultiplier:y=1,autoResize:b=!0,prevent:x,virtualScroll:S,overscroll:C=!0,autoRaf:w=!1,anchors:T=!1,autoToggle:E=!1,allowNestedScroll:D=!1,__experimental__naiveDimensions:O=!1,naiveDimensions:k=O,stopInertiaOnNavigate:A=!1,respectReducedMotion:j=!0}={}){window.lenisVersion=e,window.lenis||(window.lenis={}),window.lenis.version=e,g===`horizontal`&&(window.lenis.horizontal=!0),a===!0&&(window.lenis.touch=!0),this.isIos=/(iPad|iPhone|iPod)/g.test(navigator.userAgent),t&&t!==document.documentElement||(t=window),typeof l==`number`&&typeof u!=`function`?u=f:typeof u==`function`&&typeof l!=`number`&&(l=1),this.options={wrapper:t,content:n,eventsTarget:r,smoothWheel:i,syncTouch:a,syncTouchLerp:o,touchInertiaExponent:c,duration:l,easing:u,lerp:m,infinite:h,gestureOrientation:_,orientation:g,touchMultiplier:v,wheelMultiplier:y,autoResize:b,prevent:x,virtualScroll:S,overscroll:C,autoRaf:w,anchors:T,autoToggle:E,allowNestedScroll:D,naiveDimensions:k,stopInertiaOnNavigate:A,respectReducedMotion:j},this.dimensions=new s(t,n,{autoResize:b}),this.updateClassName(),this.targetScroll=this.animatedScroll=this.actualScroll,this.options.wrapper.addEventListener(`scroll`,this.onNativeScroll),this.options.wrapper.addEventListener(`scrollend`,this.onScrollEnd,{capture:!0}),(this.options.anchors||this.options.stopInertiaOnNavigate)&&this.options.wrapper.addEventListener(`click`,this.onClick),this.options.wrapper.addEventListener(`pointerdown`,this.onPointerDown),this.virtualScroll=new d(r,{touchMultiplier:v,wheelMultiplier:y}),this.virtualScroll.on(`scroll`,this.onVirtualScroll),this.options.autoToggle&&(this.checkOverflow(),this.rootElement.addEventListener(`transitionend`,this.onTransitionEnd)),p.set(this.rootElement,this)}destroy(){for(let e of this.nestedInstances)e.destroy();this.nestedInstances.clear(),p.get(this.rootElement)===this&&p.delete(this.rootElement),this.emitter.destroy(),this._resetVelocityTimeout!==null&&(clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null),this.options.wrapper.removeEventListener(`scroll`,this.onNativeScroll),this.options.wrapper.removeEventListener(`scrollend`,this.onScrollEnd,{capture:!0}),this.options.wrapper.removeEventListener(`pointerdown`,this.onPointerDown),(this.options.anchors||this.options.stopInertiaOnNavigate)&&this.options.wrapper.removeEventListener(`click`,this.onClick),this.options.autoToggle&&this.rootElement.removeEventListener(`transitionend`,this.onTransitionEnd),this.virtualScroll.destroy(),this.dimensions.destroy(),this.cleanUpClassName(),this._rafId&&cancelAnimationFrame(this._rafId)}on(e,t){return this.emitter.on(e,t)}off(e,t){return this.emitter.off(e,t)}onScrollEnd=e=>{e instanceof CustomEvent||(this.isScrolling===`smooth`||this.isScrolling===!1)&&e.stopPropagation()};dispatchScrollendEvent=()=>{this.options.wrapper.dispatchEvent(new CustomEvent(`scrollend`,{bubbles:this.options.wrapper===window,detail:{lenisScrollEnd:!0}}))};get overflow(){let e=this.isHorizontal?`overflow-x`:`overflow-y`;return getComputedStyle(this.rootElement)[e]}checkOverflow(){[`hidden`,`clip`].includes(this.overflow)?this.internalStop():this.internalStart()}onTransitionEnd=e=>{e.propertyName?.includes(`overflow`)&&e.target===this.rootElement&&this.checkOverflow()};setScroll(e){this.isHorizontal?this.options.wrapper.scrollTo({left:e,behavior:`instant`}):this.options.wrapper.scrollTo({top:e,behavior:`instant`})}onClick=e=>{let t=e.composedPath().filter(e=>e instanceof HTMLAnchorElement&&e.href).map(e=>new URL(e.href)),n=new URL(window.location.href);if(this.options.anchors){let e=t.find(e=>n.host===e.host&&n.pathname===e.pathname&&e.hash);if(e){let t=typeof this.options.anchors==`object`&&this.options.anchors?this.options.anchors:void 0,n=decodeURIComponent(e.hash);this.scrollTo(n,t);return}}this.options.stopInertiaOnNavigate&&t.some(e=>n.host===e.host&&n.pathname!==e.pathname)&&this.internalReset()};onPointerDown=e=>{e.button===1&&this.internalReset()};isTouchOnSelectionHandle(e){let t=window.getSelection();if(!t||t.isCollapsed||t.rangeCount===0)return!1;let n=e.targetTouches[0]??e.changedTouches[0];if(!n)return!1;let r=t.getRangeAt(0).getClientRects();if(r.length===0)return!1;let i=r[0],a=r[r.length-1],o=Math.hypot(n.clientX-i.left,n.clientY-i.top)<=40,s=Math.hypot(n.clientX-a.right,n.clientY-a.bottom)<=40;return o||s}onVirtualScroll=e=>{if(typeof this.options.virtualScroll==`function`&&this.options.virtualScroll(e)===!1)return;let{deltaX:t,deltaY:n,event:r}=e;if(this.emitter.emit(`virtual-scroll`,{deltaX:t,deltaY:n,event:r}),r.ctrlKey||r.lenisStopPropagation)return;let i=r.type.includes(`touch`),a=r.type.includes(`wheel`);if(i&&this.isIos&&(r.type===`touchstart`&&(this._isDraggingSelection=this.isTouchOnSelectionHandle(r)),this._isDraggingSelection)){r.type===`touchend`&&(this._isDraggingSelection=!1);return}this.isTouching=r.type===`touchstart`||r.type===`touchmove`;let o=t===0&&n===0;if(this.options.syncTouch&&i&&r.type===`touchstart`&&o&&!this.isStopped&&!this.isLocked){this.internalReset();return}let s=this.options.gestureOrientation===`vertical`&&n===0||this.options.gestureOrientation===`horizontal`&&t===0,c=this.options.allowNestedScroll===`smooth`;if(o||s&&!c)return;let l=Math.abs(t)>=Math.abs(n)?`horizontal`:`vertical`;if(this._adopter&&l!==(this.isHorizontal?`horizontal`:`vertical`))return;let u=r.composedPath();u=u.slice(0,u.indexOf(this.rootElement));let d=this.options.prevent,f=e=>typeof d==`function`&&d?.(e)||e.hasAttribute?.(`data-lenis-prevent`)||l===`vertical`&&e.hasAttribute?.(`data-lenis-prevent-vertical`)||l===`horizontal`&&e.hasAttribute?.(`data-lenis-prevent-horizontal`)||i&&e.hasAttribute?.(`data-lenis-prevent-touch`)||a&&e.hasAttribute?.(`data-lenis-prevent-wheel`),p=u.find(e=>e instanceof HTMLElement&&(f(e)||this.options.allowNestedScroll&&this.hasNestedScroll(e,{deltaX:t,deltaY:n})));if(p){c&&(a&&this.options.smoothWheel||i&&this.options.syncTouch)&&!u.slice(u.indexOf(p)).some(e=>e instanceof HTMLElement&&f(e))&&this.isNestedAdoptable(p)&&this.adoptNestedScroller(p,e);return}if(s)return;let m=this.options.syncTouch&&i||this.options.smoothWheel&&a,h=!m&&r.type===`touchmove`&&!r.cancelable;if(this.isStopped||this.isLocked&&!h){r.cancelable&&r.preventDefault();return}if(!m){this.isScrolling=`native`,this.isLocked=!1,this.animate.stop(),this.settleNativeScrollLater(),r.lenisStopPropagation=!0;return}let g=n;this.options.gestureOrientation===`both`?g=Math.abs(n)>Math.abs(t)?n:t:this.options.gestureOrientation===`horizontal`&&(g=t),(!this.options.overscroll||this.options.infinite||this.options.wrapper!==window&&this.limit>0&&(this.animatedScroll>0&&this.animatedScroll<this.limit||this.animatedScroll===0&&(this._adopter?g:n)>0||this.animatedScroll===this.limit&&(this._adopter?g:n)<0))&&(r.lenisStopPropagation=!0),r.cancelable&&r.preventDefault();let _=i&&this.options.syncTouch,v=i&&r.type===`touchend`;v&&(g=Math.sign(g)*Math.abs(this.velocity)**this.options.touchInertiaExponent),this.scrollTo(this.targetScroll+g,{programmatic:!1,..._?{lerp:v?this.options.syncTouchLerp:1}:{lerp:this.options.lerp,duration:this.options.duration,easing:this.options.easing}})};resize(){this.sweepNestedInstances(),this.dimensions.resize(),this.animatedScroll=this.targetScroll=this.actualScroll,this.emit()}emit(){this.emitter.emit(`scroll`,this)}onNativeScroll=()=>{if(this._resetVelocityTimeout!==null&&(clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null),this._preventNextNativeScrollEvent)this._preventNextNativeScrollEvent=!1;else if(this.isScrolling===!1||this.isScrolling===`native`){let e=this.animatedScroll;this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity,this.velocity=this.animatedScroll-e,this.direction=Math.sign(this.animatedScroll-e),this.isStopped||(this.isScrolling=`native`),this.emit(),this.settleNativeScrollLater()}};settleNativeScrollLater(){this._resetVelocityTimeout!==null&&clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=setTimeout(()=>{this._resetVelocityTimeout=null,this.isScrolling!==`smooth`&&(this.isScrolling!==!1||this.velocity!==0)&&(this.lastVelocity=this.velocity,this.velocity=0,this.isScrolling=!1,this.emit())},400)}internalReset(){this.isLocked=!1,this.isScrolling=!1,this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity=0,this.animate.stop()}reset(){this.internalReset(),this.emit()}start(){this.isStopped&&(this.options.autoToggle?this.rootElement.style.removeProperty(`overflow`):this.internalStart())}internalStart(){this.isStopped&&(this.internalReset(),this.isStopped=!1,this.emit())}stop(){this.isStopped||(this.options.autoToggle?this.rootElement.style.setProperty(`overflow`,`clip`):this.internalStop())}internalStop(){this.isStopped||(this.internalReset(),this.isStopped=!0,this.emit())}lock(){this._isManuallyLocked=!0,this.updateClassName()}unlock(){this._isManuallyLocked=!1,this._isLocked=!1,this.updateClassName()}raf=e=>{let t=this.time||e;if(this.time=e,this.animate.advance((e-t)*.001),this.nestedInstances.size>0){for(let n of this.nestedInstances)n.time=t,n.raf(e);++this._nestedSweepFrame>=60&&(this._nestedSweepFrame=0,this.sweepNestedInstances())}this.options.autoRaf&&(this._rafId=this.isAnimating?requestAnimationFrame(this.raf):null)};get isAnimating(){if(this.animate.isRunning)return!0;for(let e of this.nestedInstances)if(e.isAnimating)return!0;return!1}startRaf(){if(this._adopter)return this._adopter.startRaf();this.options.autoRaf&&this._rafId===null&&(this._rafId=requestAnimationFrame(e=>{this.time=e-1e3/60,this.raf(e)}))}scrollTo(e,{offset:n=0,immediate:r=!1,lock:i=!1,programmatic:a=!0,lerp:o=a?this.options.lerp:void 0,duration:s=a?this.options.duration:void 0,easing:c=a?this.options.easing:void 0,onStart:l,onComplete:u,force:d=!1,userData:p}={}){if(this.prefersReducedMotion&&(a?r=!0:(o=1,s=void 0,c=void 0)),(this.isStopped||this._isLocked)&&!d)return;let m=e,h=n;if(typeof m==`string`&&[`top`,`left`,`start`,`#`].includes(m))m=0;else if(typeof m==`string`&&[`bottom`,`right`,`end`].includes(m))m=this.limit;else{let e=null;if(typeof m==`string`?(e=m.startsWith(`#`)?document.getElementById(m.slice(1)):document.querySelector(m),e||(m===`#top`?m=0:console.warn(`Lenis: Target not found`,m))):m instanceof Element&&(e=m),e){if(this.options.wrapper!==window){let e=this.rootElement.getBoundingClientRect();h-=this.isHorizontal?e.left:e.top}let t=e.getBoundingClientRect(),n=getComputedStyle(e),r=this.isHorizontal?Number.parseFloat(n.scrollMarginLeft):Number.parseFloat(n.scrollMarginTop),i=getComputedStyle(this.rootElement),a=this.isHorizontal?Number.parseFloat(i.scrollPaddingLeft):Number.parseFloat(i.scrollPaddingTop);m=(this.isHorizontal?t.left:t.top)+this.animatedScroll-(Number.isNaN(r)?0:r)-(Number.isNaN(a)?0:a)}}if(typeof m==`number`){if(m+=h,this.options.infinite){if(a){this.targetScroll=this.animatedScroll=this.scroll;let e=m-this.animatedScroll;e>this.limit/2?m-=this.limit:e<-this.limit/2&&(m+=this.limit)}}else m=t(0,m,this.limit);m===this.targetScroll?(l?.(this),u?.(this)):(this.userData=p??{},r?(this.animatedScroll=this.targetScroll=m,this.setScroll(this.scroll),this.internalReset(),this.preventNextNativeScrollEvent(),this.emit(),u?.(this),this.userData={},requestAnimationFrame(()=>{this.dispatchScrollendEvent()})):(a||(this.targetScroll=m),typeof s==`number`&&typeof c!=`function`?c=f:typeof c==`function`&&typeof s!=`number`&&(s=1),this.animate.fromTo(this.animatedScroll,m,{duration:s,easing:c,lerp:o,onStart:()=>{i&&(this.isLocked=!0),this.isScrolling=`smooth`,l?.(this)},onUpdate:(e,t)=>{this.isScrolling=`smooth`,this.lastVelocity=this.velocity,this.velocity=e-this.animatedScroll,this.direction=Math.sign(this.velocity),this.animatedScroll=e,this.setScroll(this.scroll),a&&(this.targetScroll=e),t||this.emit(),t&&(this.internalReset(),this.emit(),u?.(this),this.userData={},requestAnimationFrame(()=>{this.dispatchScrollendEvent()}),this.preventNextNativeScrollEvent())}}),this.startRaf()))}}preventNextNativeScrollEvent(){this._preventNextNativeScrollEvent=!0,requestAnimationFrame(()=>{this._preventNextNativeScrollEvent=!1})}sweepNestedInstances(){for(let e of this.nestedInstances)e.rootElement.isConnected||(this.nestedInstances.delete(e),e.destroy())}isNestedAdoptable(e){return!(p.has(e)||e instanceof HTMLInputElement||e instanceof HTMLTextAreaElement||e instanceof HTMLSelectElement||e.isContentEditable)}adoptNestedScroller(e,t){let r=getComputedStyle(e),i=[`auto`,`overlay`,`scroll`].includes(r.overflowX)&&e.scrollWidth>e.clientWidth,a=[`auto`,`overlay`,`scroll`].includes(r.overflowY)&&e.scrollHeight>e.clientHeight,o=i&&!a?`horizontal`:`vertical`,s=window.lenis?.horizontal,c=new n({wrapper:e,content:e.firstElementChild??e,eventsTarget:e,orientation:o,gestureOrientation:o,smoothWheel:this.options.smoothWheel,syncTouch:this.options.syncTouch,syncTouchLerp:this.options.syncTouchLerp,touchInertiaExponent:this.options.touchInertiaExponent,duration:this.options.duration,easing:this.options.easing,lerp:this.options.lerp,touchMultiplier:this.options.touchMultiplier,wheelMultiplier:this.options.wheelMultiplier,autoResize:this.options.autoResize,prevent:this.options.prevent,overscroll:this.options.overscroll,allowNestedScroll:this.options.allowNestedScroll,naiveDimensions:this.options.naiveDimensions,respectReducedMotion:this.options.respectReducedMotion,infinite:!1,anchors:!1,autoToggle:!1,stopInertiaOnNavigate:!1,autoRaf:!1});c._adopter=this,window.lenis&&(window.lenis.horizontal=s),this.nestedInstances.add(c),t.event.type.includes(`touch`)&&(c.virtualScroll.touchStart.x=this.virtualScroll.touchStart.x,c.virtualScroll.touchStart.y=this.virtualScroll.touchStart.y,c.virtualScroll.lastDelta.x=this.virtualScroll.lastDelta.x,c.virtualScroll.lastDelta.y=this.virtualScroll.lastDelta.y),c.onVirtualScroll(t)}hasNestedScroll(e,{deltaX:t,deltaY:n}){let r=Date.now();e._lenis||={};let i=e._lenis,a,o,s,c,l,u,d,f,p,m;if(r-(i.time??0)>2e3){i.time=Date.now();let t=window.getComputedStyle(e);if(i.computedStyle=t,a=[`auto`,`overlay`,`scroll`].includes(t.overflowX),o=[`auto`,`overlay`,`scroll`].includes(t.overflowY),l=[`auto`].includes(t.overscrollBehaviorX),u=[`auto`].includes(t.overscrollBehaviorY),i.hasOverflowX=a,i.hasOverflowY=o,!(a||o))return!1;d=e.scrollWidth,f=e.scrollHeight,p=e.clientWidth,m=e.clientHeight,s=d>p,c=f>m,i.isScrollableX=s,i.isScrollableY=c,i.scrollWidth=d,i.scrollHeight=f,i.clientWidth=p,i.clientHeight=m,i.hasOverscrollBehaviorX=l,i.hasOverscrollBehaviorY=u}else s=i.isScrollableX,c=i.isScrollableY,a=i.hasOverflowX,o=i.hasOverflowY,d=i.scrollWidth,f=i.scrollHeight,p=i.clientWidth,m=i.clientHeight,l=i.hasOverscrollBehaviorX,u=i.hasOverscrollBehaviorY;if(!(a&&s||o&&c))return!1;let h=Math.abs(t)>=Math.abs(n)?`horizontal`:`vertical`,g,_,v,y,b,x;if(h===`horizontal`)g=Math.round(e.scrollLeft),_=d-p,v=t,y=a,b=s,x=l;else if(h===`vertical`)g=Math.round(e.scrollTop),_=f-m,v=n,y=o,b=c,x=u;else return!1;return!x&&(g>=_||g<=0)||(v>0?g<_:g>0)&&y&&b}get rootElement(){return this.options.wrapper===window?document.documentElement:this.options.wrapper}get limit(){return this.options.naiveDimensions?this.isHorizontal?this.rootElement.scrollWidth-this.rootElement.clientWidth:this.rootElement.scrollHeight-this.rootElement.clientHeight:this.dimensions.limit[this.isHorizontal?`x`:`y`]}get isHorizontal(){return this.options.orientation===`horizontal`}get actualScroll(){let e=this.options.wrapper;return this.isHorizontal?e.scrollX??e.scrollLeft:e.scrollY??e.scrollTop}get scroll(){return this.options.infinite?i(this.animatedScroll,this.limit):this.animatedScroll}get progress(){return this.limit===0?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(e){this._isScrolling!==e&&(this._isScrolling=e,this.updateClassName())}get isStopped(){return this._isStopped}set isStopped(e){this._isStopped!==e&&(this._isStopped=e,this.updateClassName())}get isLocked(){return this._isLocked||this._isManuallyLocked}set isLocked(e){this._isLocked!==e&&(this._isLocked=e,this.updateClassName())}get isSmooth(){return this.isScrolling===`smooth`}get prefersReducedMotion(){return this.options.respectReducedMotion&&this.reducedMotionMediaQuery.matches}get className(){let e=`lenis`;return this.options.autoToggle&&(e+=` lenis-autoToggle`),this.isStopped&&(e+=` lenis-stopped`),this.isLocked&&(e+=` lenis-locked`),this.isScrolling&&(e+=` lenis-scrolling`),this.isScrolling===`smooth`&&(e+=` lenis-smooth`),e}updateClassName(){this.cleanUpClassName(),this.className.split(` `).forEach(e=>{this.rootElement.classList.add(e)})}cleanUpClassName(){for(let e of Array.from(this.rootElement.classList))(e===`lenis`||e.startsWith(`lenis-`))&&this.rootElement.classList.remove(e)}};globalThis.Lenis=m,globalThis.Lenis.prototype=m.prototype})();
+//# sourceMappingURL=lenis.min.js.map
+</script>
+<script>
+{
+const SMW={"p1": 1120, "p2": 1120, "p3": 1120, "p5": 1120, "s1": 1216, "s2": 1216, "s3": 1216, "s4": 1638, "s5": 1216, "r1": 1200, "r2": 1200, "r3": 1200, "r4": 1200, "r5": 1200};
+const IMG={"p1": "images/p1.webp", "p2": "images/p2.webp", "p3": "images/p3.webp", "p4": "images/p4.webp", "p5": "images/p5.webp", "s1": "images/s1.webp", "s2": "images/s2.webp", "s3": "images/s3.webp", "s4": "images/s4.webp", "s5": "images/s5.webp", "r1": "images/r1.webp", "r2": "images/r2.webp", "r3": "images/r3.webp", "r4": "images/r4.webp", "r5": "images/r5.webp"};
+const PRICE={p1:25,p2:28,p3:22,p4:35,p5:30};
+const P=[
+ {id:'p1',name:'Clear Skin Balm',size:'30 ml',type:'tin',bg:'#BFDCAE',
+  desc:'A gentle balm for skin prone to blemishes, that leaves it feeling calm and comfortable. Free from alcohol, parabens, mineral oil and synthetic fragrance.',
+  use:'In the evening, warm a little between your fingertips and press it onto clean skin. Use on areas of concern or as a thin layer all over.',
+  key:['Beeswax','Aloe vera','Cocoa butter','Olive oil'],
+  full:{Base:['Beeswax','Cetyl esters','Cocoa butter'],Plant:['Aloe vera','Olive oil'],Added:['B vitamins','Sulfur']},scene:'s1',row:'r1'},
+ {id:'p2',name:'Daytime Cream',size:'30 ml',type:'tin',bg:'#F2C9CB',
+  desc:'A light daily moisturiser with beeswax and cocoa butter, for everyday wear, from mountain days to city streets.',
+  use:'Smooth over face and neck as the last step of your morning routine. Reapply during the day whenever skin feels dry.',
+  key:['Zinc oxide','Cocoa butter','Olive oil','Beeswax'],
+  full:{Base:['Beeswax','Cetyl esters','Cocoa butter','Distilled water'],Plant:['Olive oil'],Added:['Zinc oxide','Borax','Vitamins A and B']},scene:'s2',row:'r2'},
+ {id:'p3',name:'After-Sun Balm',size:'30 ml',type:'tin',bg:'#F4DC8F',
+  desc:'Chamomile, aloe and shea in a soft, cooling balm from a family recipe, for skin that has spent the day in the sun.',
+  use:'After a day outdoors, smooth a generous layer onto clean skin. Reapply whenever skin feels tight or warm.',
+  key:['Chamomile','Aloe juice','Shea butter','Beeswax'],
+  full:{Base:['Beeswax','Shea butter'],Plant:['Olive oil','Chamomile tincture','Aloe juice']},scene:'s3',row:'r3'},
+ {id:'p4',name:'Golden Body Oil',size:'100 ml',type:'bottle',bg:'#F5C27E',lig:'Carrot, avocado, shea, cocoa, coconut and rose oils',
+  desc:'A blend of six oils that leaves skin soft with a warm, golden glow, scented with patchouli and ylang-ylang.',
+  use:'Massage onto dry skin after a shower or before time in the sun. A few drops are enough for arms and legs.',
+  key:['Carrot','Avocado','Coconut','Rose'],
+  full:{Oils:['Carrot','Avocado','Coconut','Rose'],Butters:['Shea','Cocoa'],Scent:['Patchouli','Ylang-ylang']},scene:'s4',row:'r4'},
+ {id:'p5',name:'Coffee Scrub',size:'200 ml',type:'jar',bg:'#DABFA4',lig:'Coffee, sea salt, kaolin, almond & jojoba oil',
+  desc:'Raw coffee beans, sea salt and kaolin in olive and almond oil. Buffs away dry skin for a smooth, even feel.',
+  use:'In the shower, massage onto damp skin in small circles, then rinse. Two or three times a week is plenty.',
+  key:['Raw coffee','Sea salt','Kaolin','Cinnamon'],
+  full:{Scrub:['Raw coffee bean','Sea salt','Kaolin'],Oils:['Olive','Almond','Jojoba'],Scent:['Cinnamon','Vanilla aroma']},scene:'s5',row:'r5'}
+];
+const LB={p1:[13.7,9.5,72.1,52],p2:[12,7.7,75.5,42.7],p3:[11.5,7,77,45.5],p4:[19.5,31.5,57,55],p5:[3,38.7,94,43.2]};
+const SS=(n,sz)=>SMW[n]?` srcset="${IMG[n].replace('.webp','-640.webp')} 640w, ${IMG[n]} ${SMW[n]}w" sizes="${sz}"`:'';
+const MK='<svg class="mk" viewBox="0 0 100 112" aria-hidden="true"><use href="#mark"/></svg>';
+function pack(p,mini){
+  const b=LB[p.id],pos=`left:${b[0]}%;top:${b[1]}%;width:${b[2]}%;height:${b[3]}%`;let inner;
+  inner=`<div class="wm">Usuli</div><i class="rule"></i><div class="nm">${p.name}</div>`;
+  return `<div class="pack${p.type==='bottle'?' tall':''}"><img src="${IMG[p.id]}"${SS(p.id,mini?'64px':'(max-width:820px) 60vw, 440px')} decoding="async" alt="${mini?'':'Usuli '+p.name+', '+p.size}"></div>`; /* label text is printed into the photo (perspective-correct) */
+}
+const SL={s1:[60.5,32.5,22.5,20.5,-6,'2.4cqw'],s2:[16,35.5,27,25,-4,'2.6cqw'],s3:[62,38.6,26,21.2,-3,'2.5cqw'],s4:[38.6,35.5,17.6,23,0,'2.2cqw'],s5:[29,41.5,41.5,19,0,'3cqw']};
+function scene(p){const g=SL[p.scene];return `<div class="sw"><img src="${IMG[p.scene]}"${SS(p.scene,'(max-width:820px) 90vw, 300px')} alt="${p.name} styled with its ingredients" loading="lazy" decoding="async"></div>`}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* smooth, weighted scrolling for mouse wheels and trackpads; touch keeps the phone's own scrolling */
+let lenis=null;try{if(!reduce&&window.Lenis)lenis=new Lenis({lerp:.13,wheelMultiplier:1,smoothWheel:true,anchors:true,autoRaf:false})}catch(e){}
+const goTo=(target)=>{if(lenis)lenis.scrollTo(target,{duration:1.4});else if(typeof target==='number')scrollTo({top:target,behavior:reduce?'auto':'smooth'});else target.scrollIntoView({behavior:reduce?'auto':'smooth'})};
+if(reduce)document.body.classList.add('rm');
+const $=s=>document.querySelector(s);
+document.querySelectorAll('[data-pack]').forEach(el=>el.innerHTML=pack(P[0]));
+if(reduce){$('#slotHero').innerHTML=pack(P[0]);$('#slotOrbit').innerHTML=pack(P[0])}
+
+/* intro */
+const intro=$('#intro');
+function start(){intro.classList.add('done');document.body.classList.add('ready');setTimeout(()=>intro.remove(),900)}
+let seen=false;try{seen=!!localStorage.getItem('usuli-seen');localStorage.setItem('usuli-seen','1')}catch(e){}
+if(reduce||seen){intro.remove();document.body.classList.add('ready')}else{setTimeout(start,850);intro.addEventListener('click',start)}
+
+/* band */
+
+
+/* lineup */
+const track=$('#track'),nav=$('#lnNav'),line=$('#collection');
+line.style.setProperty('--n',P.length);
+track.innerHTML=P.map((p,i)=>`<article class="panel" style="background:${p.bg}" aria-label="${p.name}">
+  <div class="name-bg" aria-hidden="true">${p.name.split(' ').slice(-1)[0]}</div>
+  <div class="info"><div class="eyebrow">0${i+1} · ${p.size} · <b class="pr-tag">€${PRICE[p.id]}</b></div><h3>${p.name}</h3><p>${p.desc}</p>
+   <ul class="chips" aria-label="Key ingredients">${p.key.map(k=>`<li>${k}</li>`).join('')}</ul>
+   <div class="price"><button class="btn magnet" type="button" data-add="${i}">Add to basket · €${PRICE[p.id]}</button><a class="btn ghost" href="#inside" data-see="${i}">Ingredients &amp; use</a></div></div>
+  <div class="prod${p.type==='bottle'?' tall':''}"><div class="halo"></div><div class="floater" style="animation-delay:-${i*1.3}s">${pack(p)}</div></div>
+  <div class="card">${scene(p)}</div>
+ </article>`).join('');
+nav.innerHTML=P.map((p,i)=>`<li><button type="button" aria-label="${p.name}" data-go="${i}">${pack(p,1)}</button></li>`).join('');
+const panels=[...track.children];panels.forEach((pn,i)=>{if(i){pn.inert=true;pn.setAttribute('aria-hidden','true')}});
+const _x=0,prods=panels.map(p=>p.querySelector('.prod')),cards=panels.map(p=>p.querySelector('.card')),cardImgs=panels.map(p=>p.querySelector('.card .sw')),names=panels.map(p=>p.querySelector('.name-bg'));
+nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=+b.dataset.go;const top=line.offsetTop+(line.offsetHeight-innerHeight)*(i/(P.length-1));goTo(top+2)});
+track.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a)add(P[+a.dataset.add],a);const s=e.target.closest('[data-see]');if(s)selectInside(+s.dataset.see)});
+
+/* snap: when scrolling stops between two products, ease to the nearest one */
+let snapT=0;
+function snapCheck(){clearTimeout(snapT);snapT=setTimeout(()=>{
+  if(document.getElementById('drawer').classList.contains('open')||!M.lH)return;const y=scrollY,vh=innerHeight,span=M.lH-vh;
+  if(y<=M.lTop+2||y>=M.lTop+span-2)return;
+  const pos=(y-M.lTop)/span*(P.length-1),ni=Math.round(pos);if(Math.abs(pos-ni)<.015)return;
+  const target=M.lTop+span*ni/(P.length-1);
+  if(lenis)lenis.scrollTo(target,{duration:.75});else scrollTo({top:target,behavior:reduce?'auto':'smooth'})},160)}
+addEventListener('scroll',snapCheck,{passive:true});
+
+/* inside */
+const tabs=$('#tabs');
+tabs.innerHTML=P.map((p,i)=>`<button type="button" role="tab" aria-selected="${i===0}" data-t="${i}">${p.name}</button>`).join('');
+tabs.onclick=e=>{const b=e.target.closest('[data-t]');if(b)selectInside(+b.dataset.t)};
+let insideCur=-1;const ind=document.createElement('span');ind.className='tab-ind';ind.setAttribute('aria-hidden','true');tabs.prepend(ind);
+function moveInd(){const b=tabs.querySelector('[aria-selected="true"]');if(!b)return;ind.style.width=b.offsetWidth+'px';ind.style.height=b.offsetHeight+'px';ind.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`;if(tabs.scrollWidth>tabs.clientWidth)tabs.scrollTo({left:b.offsetLeft-tabs.clientWidth/2+b.offsetWidth/2,behavior:reduce?'auto':'smooth'})}
+addEventListener('resize',moveInd);
+const swap=(box,el)=>{const olds=[...box.querySelectorAll(':scope > .sw, :scope > img')];
+  if(reduce||!olds.length){olds.forEach(o=>o.remove());box.appendChild(el);return}
+  el.classList.add('pre');box.appendChild(el);
+  olds.forEach(o=>{o.classList.add('out');setTimeout(()=>o.remove(),1400)});
+  const go=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.remove('pre')));
+  const img=el.tagName==='IMG'?el:el.querySelector('img');img.complete?go():img.onload=go};
+function selectInside(i){
+  if(i===insideCur)return;const first=insideCur<0;insideCur=i;const p=P[i];
+  tabs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));moveInd();
+  const h=$('#insideTitle');
+  if(!first&&!reduce){const o=h.querySelector('.nmv:not(.out)'),n=document.createElement('span');n.className='nmv pre';n.textContent=p.name;h.appendChild(n);
+    if(o){o.classList.add('out');setTimeout(()=>o.remove(),1000)}requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('pre')))}
+  else h.innerHTML=`<span class="nmv">${p.name}</span>`;
+  const ut=$('#useTxt');if(first||reduce)ut.textContent=p.use;else{ut.classList.add('fading');setTimeout(()=>{ut.textContent=p.use;ut.classList.remove('fading')},350)}
+  const rw=$('#rowWrap');
+  if(p.row){rw.classList.remove('noimg');const r=new Image();r.src=IMG[p.row];r.alt='Ingredients: '+p.key.join(', ');setTimeout(()=>swap(rw,r),first?0:120)}
+  else{rw.classList.add('noimg');rw.querySelectorAll('img').forEach(x=>x.remove());$('#rowAlt').innerHTML=p.key.map(k=>`<span>${k}</span>`).join('')}
+  const cols=$('#cols'),fill=()=>{cols.innerHTML=Object.entries(p.full).map(([k,v],c)=>`<div><h4 style="animation-delay:${c*90}ms">${k}</h4><ul>${v.map((x,j)=>`<li style="animation-delay:${c*90+(j+1)*70}ms">${x}</li>`).join('')}</ul></div>`).join('');cols.classList.remove('fading')};
+  if(first||reduce)fill();else{cols.classList.add('fading');setTimeout(fill,350)}
+}
+selectInside(0);requestAnimationFrame(moveInd);document.fonts&&document.fonts.ready.then(moveInd);
+
+/* basket */
+const SHIP=5,FREE=60;
+let cart={};try{cart=JSON.parse(localStorage.getItem('usuli-cart')||'{}')||{}}catch(e){cart={}}
+const cEl=$('#count'),toast=$('#toast'),bb=$('#basketBtn'),drawer=$('#drawer'),scrim=$('#scrim'),drBody=$('#drBody'),drFoot=$('#drFoot');
+let view='cart';
+function say(t){toast.textContent=t;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('show'),2600)}
+const gel=n=>'€'+n.toFixed(2).replace('.00','');
+function save(){try{localStorage.setItem('usuli-cart',JSON.stringify(cart))}catch(e){}}
+function totals(){let n=0,s=0;for(const[id,q]of Object.entries(cart)){n+=q;s+=q*PRICE[id]}return{n,s,ship:s>=FREE||!s?0:SHIP}}
+function renderCount(){const{n}=totals();cEl.textContent=n;bb.setAttribute('aria-label',`Basket, ${n} item${n===1?'':'s'}`)}
+function renderCart(){
+  const{n,s,ship}=totals();$('#drTitle').textContent=view==='pay'?'Checkout':view==='done'?'Thank you':'Your basket';
+  if(view==='done'){drBody.innerHTML=`<div class="done"><b>Order placed.</b><p>This is a demo, so no payment was taken. In the live shop you'd now get a confirmation email.</p></div>`;drFoot.innerHTML=`<button class="btn" type="button" data-a="close">Keep browsing</button>`;return}
+  if(!n){drBody.innerHTML=`<div class="empty"><b>Your basket is empty.</b>Five handmade recipes are waiting.</div>`;drFoot.innerHTML=`<button class="btn" type="button" data-a="shop">Shop the collection</button>`;return}
+  if(view==='pay'){
+    drBody.innerHTML=`<form class="ship" id="shipForm" novalidate><p class="stp">1 · Delivery</p>
+      <label for="dName">Full name</label><input id="dName" autocomplete="name" value="${D.name||''}">
+      <label for="dPhone">Phone</label><input id="dPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+995 5XX XX XX XX" value="${D.phone||''}">
+      <label for="dCity">City</label><input id="dCity" autocomplete="address-level2" placeholder="Tbilisi" value="${D.city||''}">
+      <label for="dAddr">Street address</label><input id="dAddr" autocomplete="street-address" value="${D.addr||''}">
+      <p class="err" id="dErr" role="alert"></p></form>
+      <p class="stp">2 · Payment</p><div class="pay">
+      <label><input type="radio" name="pm" value="card" checked> Card <small>Visa · Mastercard</small></label>
+      <label><input type="radio" name="pm" value="wallet"> Apple Pay / Google Pay</label>
+      <label><input type="radio" name="pm" value="inst"> Pay in instalments <small>TBC / BOG</small></label>
+      <label><input type="radio" name="pm" value="cod"> Cash on delivery <small>selected countries</small></label></div>
+      <button class="back" type="button" data-a="cart">Back to basket</button>`;
+    drFoot.innerHTML=`<div class="sum"><span>Delivery · 2–5 days</span><span>${ship?gel(ship):'Free'}</span></div><div class="sum total"><span>Total</span><span>${gel(s+ship)}</span></div><button class="btn" type="button" data-a="place">Place order</button><p class="note">Demo checkout. No payment is taken.</p>`;return}
+  drBody.innerHTML=Object.entries(cart).map(([id,q])=>{const p=P.find(x=>x.id===id);return `<div class="line"><div class="th"><img src="${IMG[id]}" alt=""></div><div><b>${p.name}</b><small>${p.size}</small><br><span class="qty"><button type="button" data-q="${id}" data-d="-1" aria-label="One less ${p.name}">−</button><span>${q}</span><button type="button" data-q="${id}" data-d="1" aria-label="One more ${p.name}">+</button></span></div><div class="pr">${gel(q*PRICE[id])}<button class="rm" type="button" data-r="${id}">Remove</button></div></div>`}).join('');
+  drFoot.innerHTML=`<div class="sum"><span>Subtotal</span><span>${gel(s)}</span></div><div class="sum"><span>Delivery</span><span>${ship?gel(ship):'Free'}</span></div>${ship?`<div class="note" style="margin:0 0 4px;text-align:left">Free delivery from €${FREE}. You're ${gel(FREE-s)} away.</div>`:''}<div class="sum total"><span>Total</span><span>${gel(s+ship)}</span></div><button class="btn" type="button" data-a="pay">Checkout</button><p class="note">Sample prices for this concept.</p>`;
+}
+let lastFocus=null;
+function openCart(){view=view==='done'?'cart':view;renderCart();lastFocus=document.activeElement;drawer.classList.add('open');scrim.classList.add('open');drawer.setAttribute('aria-hidden','false');document.documentElement.style.overflow='hidden';lenis&&lenis.stop();setTimeout(()=>$('#drClose').focus(),300)}
+function closeCart(){drawer.classList.remove('open');scrim.classList.remove('open');drawer.setAttribute('aria-hidden','true');document.documentElement.style.overflow='';lenis&&lenis.start();if(view!=='pay')view='cart';lastFocus&&lastFocus.focus()}
+bb.onclick=openCart;scrim.onclick=closeCart;$('#drClose').onclick=closeCart;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeCart()});
+drawer.addEventListener('click',e=>{const q=e.target.closest('[data-q]'),r=e.target.closest('[data-r]'),a=e.target.closest('[data-a]');
+  if(q){const id=q.dataset.q;cart[id]=(cart[id]||0)+ +q.dataset.d;if(cart[id]<=0)delete cart[id]}
+  if(r)delete cart[r.dataset.r];
+  if(a){const k=a.dataset.a;if(k==='close'){view='cart';closeCart();return}if(k==='shop'){closeCart();goTo($('#collection'));return}
+    if(k==='place'){if(!checkShip())return;cart={};view='done'}else view=k}
+  save();renderCount();renderCart()});
+const D={};
+function checkShip(){const f={name:$('#dName'),phone:$('#dPhone'),city:$('#dCity'),addr:$('#dAddr')};let bad=null;
+  for(const k in f){const v=f[k].value.trim();D[k]=v;const ok=k==='phone'?/^[+\d][\d\s-]{7,}$/.test(v):v.length>1;f[k].setAttribute('aria-invalid',ok?'false':'true');if(!ok&&!bad)bad=f[k]}
+  if(bad){$('#dErr').textContent='Please fill in your name, phone, city and address so we can deliver your order.';bad.focus();return false}return true}
+function add(p,btn){
+  cart[p.id]=(cart[p.id]||0)+1;save();renderCount();if(drawer.classList.contains('open'))renderCart();say(`Added: ${p.name} · €${PRICE[p.id]}`);
+  const done=()=>{cEl.classList.add('bump');setTimeout(()=>cEl.classList.remove('bump'),450)};
+  if(reduce||!btn)return done();
+  const a=btn.getBoundingClientRect(),z=cEl.getBoundingClientRect(),f=document.createElement('img');
+  f.src=IMG[p.id];f.className='flyer';f.alt='';document.body.appendChild(f);
+  const x0=a.left+a.width/2-35,y0=a.top-40,x1=z.left+z.width/2-35,y1=z.top+z.height/2-35;
+  f.animate([{transform:`translate(${x0}px,${y0}px) scale(1)`,opacity:1},{transform:`translate(${(x0+x1)/2}px,${Math.min(y0,y1)-120}px) scale(.8) rotate(-12deg)`,opacity:1,offset:.5},{transform:`translate(${x1}px,${y1}px) scale(.2)`,opacity:.3}],{duration:900,easing:'cubic-bezier(.5,0,.3,1)'}).onfinish=()=>{f.remove();done()};
+}
+renderCount();
+
+/* case study */
+const cs=$('#case');let csLast=null;
+function openCase(e){if(e){e.preventDefault();e.stopPropagation()}csLast=document.activeElement;cs.classList.add('open');cs.setAttribute('aria-hidden','false');document.documentElement.style.overflow='hidden';lenis&&lenis.stop();cs.scrollTop=0;setTimeout(()=>$('#caseClose').focus(),200)}
+function closeCase(){cs.classList.remove('open');cs.setAttribute('aria-hidden','true');document.documentElement.style.overflow='';lenis&&lenis.start();csLast&&csLast.focus()}
+$('#caseLink').addEventListener('click',openCase,true);$('#caseClose').onclick=closeCase;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&cs.classList.contains('open'))closeCase()});
+if(location.hash==='#case')openCase();
+
+/* newsletter, menu */
+const okMail=v=>/^\S+@\S+\.\S+$/.test(v.trim());
+$('#news').onsubmit=e=>{e.preventDefault();$('#newsMsg').textContent=okMail($('#email').value)?'Welcome! Your 10% code is RACHA10. It is on its way to your inbox too.':'Please enter a valid email address, like you@example.com.'};
+/* the Racha letter: clear promise, honest consent, instant reward */
+$('#letterForm').onsubmit=e=>{e.preventDefault();const em=$('#lEmail'),msg=$('#lMsg');
+  if(!okMail(em.value)){em.setAttribute('aria-invalid','true');msg.textContent='Please enter a valid email address, like you@example.com.';em.focus();return}
+  em.removeAttribute('aria-invalid');
+  if(!$('#lConsent').checked){msg.textContent='Please tick the box so we can send you the letter.';$('#lConsent').focus();return}
+  const n=$('#lName').value.trim();$('#lHi').textContent=n?', '+n:'';
+  $('#letterForm').hidden=true;msg.textContent='';$('.letter-copy').querySelector('h2').textContent='Thank you for joining.';
+  const d=$('#letterDone');d.hidden=false;d.setAttribute('tabindex','-1');d.focus();
+  try{localStorage.setItem('usuli-letter','1')}catch(e){}};
+$('#lCode').onclick=()=>{try{navigator.clipboard.writeText('RACHA10')}catch(e){}$('#lCode').querySelector('small').textContent='Copied'};
+const mb=$('#menuBtn'),nv=$('#nav');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nv.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+
+/* magnetic buttons */
+if(!reduce&&matchMedia('(pointer:fine)').matches){
+  document.addEventListener('pointermove',e=>{const b=e.target.closest('.magnet');document.querySelectorAll('.magnet.mg').forEach(x=>{if(x!==b){x.style.transform='';x.classList.remove('mg')}});
+    if(!b)return;const r=b.getBoundingClientRect();b.classList.add('mg');b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.28}px)`});
+}
+
+/* reveals */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,.lines,#giant').forEach(el=>io.observe(el));
+
+/* scroll engine */
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const header=$('#header'),prog=$('#progress'),pars=[...document.querySelectorAll('[data-par]')];
+const trav=$('#trav'),travRot=$('#travRot'),sH=$('#slotHero'),sO=$('#slotOrbit'),hsh=$('#hshadow'),sP=$('#slotProm');
+const orbit=$('#ingredients'),ings=[...orbit.querySelectorAll('.ing')],steps=[...orbit.querySelectorAll('.ostep i')];
+const story=$('#collage'),phs=[...story.querySelectorAll('.ph')];
+const racha=$('#racha'),rSoft=$('#rSoft'),rSharp=$('#rSharp'),rShade=$('#rShade'),rSun=$('#rSun'),rTop=$('#rTop'),rHead=$('#rHead'),rDesc=$('#rDesc');
+const mixC=(a,b,k)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*k)).join(',')})`;
+const soft=x=>.5-Math.cos(Math.PI*clamp(x))/2; /* gentle sine ease */
+function rachaAt(rp,mob){
+  /* sunrise: a soft edge of paper slides down, uncovering sky, then hills, then flowers */
+  const sr=soft(rp/.55),h=soft((rp-.3)/.4),k=soft((rp-.6)/.28);
+  rSoft.style.opacity=0;rSharp.style.opacity=1;rSharp.style.transform=`scale(${lerp(1.06,1,sr)})`;
+  rSun.style.transform=`translate3d(0,${lerp(-26,40,sr)}%,0)`;
+  rShade.style.opacity=soft((sr-.3)/.5)*.85;
+  const c=soft((sr-.4)/.3);rHead.style.color=mixC([16,53,35],[250,250,244],c);rHead.style.setProperty('--ri',mixC([44,122,71],[222,240,208],c));
+  const H=M.rStick||innerHeight,hh=M.rHeadH||300,lift=h*H*(mob?.13:.12),s=1-h*.2;
+  rHead.style.transform=`translate3d(0,calc(-50% - ${lift}px),0) scale(${s})`;
+  rDesc.style.top=(H/2-lift+hh*s/2+(mob?32:52))+'px';
+  rDesc.style.opacity=k;rDesc.style.transform=`translate3d(-50%,${(1-k)*18}px,0)`}
+/* measure once (and on resize) instead of every frame */
+const absTop=el=>el.getBoundingClientRect().top+scrollY;let M={},dirty=true,pY=-1,pW=0,pH=0,curAi=-1;
+function measure(){M={oTop:absTop(orbit),oH:orbit.offsetHeight,lTop:absTop(line),lH:line.offsetHeight,sTop:absTop(story),rTop:absTop(racha),rH:racha.offsetHeight,docH:document.documentElement.scrollHeight,par:pars.map(el=>absTop(el.parentElement)),parH:pars.map(el=>el.parentElement.offsetHeight),rStick:racha.firstElementChild.clientHeight,rHeadH:rHead.offsetHeight};dirty=true}
+measure();addEventListener('resize',measure);addEventListener('load',measure);document.fonts&&document.fonts.ready.then(measure);
+try{new ResizeObserver(()=>measure()).observe(document.body)}catch(e){}
+const near=(y,vh,top,h)=>y>top-vh*1.2&&y<top+h+vh*.2;
+function frame(now){
+  requestAnimationFrame(frame);
+  if(lenis)lenis.raf(now);
+  const y=scrollY,vh=innerHeight,vw=innerWidth,mob=vw<820;
+  if(!dirty&&y===pY&&vw===pW&&vh===pH)return; /* nothing moved: do nothing */
+  dirty=false;pY=y;pW=vw;pH=vh;
+  header.classList.toggle('solid',y>40);
+  prog.style.transform=`scaleX(${y/(M.docH-vh)})`;
+  if(reduce)return;
+  /* reads first */
+  const oTop=M.oTop,t=ease(clamp(y/(oTop||1))),op=clamp((y-oTop)/(M.lTop-vh-oTop));
+  const s2=M.lTop-vh,e2=M.lTop,t2=ease(clamp((y-s2)/((e2-s2)||1)));
+  const travOn=t2<1&&y<M.lTop+vh;
+  const rpm=mob&&travOn&&t2<=0?sP.getBoundingClientRect():null;
+  const rh=travOn&&t2<=0?sH.getBoundingClientRect():null,ro=sO.getBoundingClientRect(),rpd=t2>0?prods[0].getBoundingClientRect():null;
+  /* parallax */
+  pars.forEach((el,i)=>{const top=M.par[i]-y;if(top>vh||top+M.parH[i]<0)return;el.style.translate=`0 ${-top*parseFloat(el.dataset.par)}px`});
+  /* traveller */
+  const land=prods[0].querySelector('.floater');
+  if(!travOn){trav.style.visibility='hidden';land.style.visibility=t2>=1?'visible':'hidden'}
+  else{let w,x,yy,rot;
+    if(t2<=0&&rpm){/* phone: hero -> rests above the promises -> ingredients, never over the text */
+      const u=clamp(y/(oTop||1)),a=soft(u/.45),b=soft((u-.55)/.45);
+      w=lerp(lerp(rh.width,rpm.width,a),ro.width,b);x=lerp(lerp(rh.left,rpm.left,a),ro.left,b);yy=lerp(lerp(rh.top,rpm.top,a),ro.top,b);rot=lerp(-10,0,a)+(op-.5)*14}
+    else if(t2<=0){w=lerp(rh.width,ro.width,t);x=lerp(rh.left,ro.left,t);yy=lerp(rh.top,ro.top,t);rot=lerp(-10,0,t)+(op-.5)*14}
+    else{w=lerp(ro.width,rpd.width,t2);x=lerp(ro.left,rpd.left,t2);yy=lerp(ro.top,rpd.top,t2);rot=lerp(7,0,t2)}
+    trav.style.visibility='visible';land.style.visibility='hidden';trav.style.zIndex=t2>0?40:30;
+    trav.style.width=w+'px';trav.style.transform=`translate3d(${x}px,${yy}px,0)`;
+    travRot.style.transform=`rotate(${rot}deg) scale(${1+Math.sin(op*Math.PI)*.06*(1-t2)})`;
+    hsh.style.opacity=1-t*1.6}
+  /* orbit */
+  if(near(y,vh,oTop,M.oH)){
+    const rx=Math.min(vw*.3,470),ry=vh*.2,GS=[0,1,3,2];
+    ings.forEach((el,i)=>{const st=.06+i*.14,k=ease(clamp((op-st)/.22));const ang=(-135+i*90+(op-.5)*22)*Math.PI/180;
+      let ex=Math.cos(ang)*rx*lerp(.45,1,k),ey=Math.sin(ang)*ry*lerp(.45,1,k)+12;
+      if(mob){const s=GS[i];ex=(s%2?1:-1)*vw*.24;ey=(s<2?vh*.03:vh*.235)+(1-k)*30}
+      el.style.opacity=k;el.style.transform=`translate(calc(-50% + ${ex}px),calc(-50% + ${ey}px)) scale(${lerp(.7,1,k)})`;steps[i]&&steps[i].classList.toggle('on',k>.5)})}
+  /* lineup */
+  if(near(y,vh,M.lTop,M.lH)){
+    const lp=clamp((y-M.lTop)/(M.lH-vh));let pos=lp*(P.length-1);if(Math.abs(pos-Math.round(pos))<.012)pos=Math.round(pos);
+    track.style.transform=`translate3d(${-pos*vw}px,0,0)`;
+    panels.forEach((pn,i)=>{const d=i-pos;if(Math.abs(d)>1.2)return;
+      prods[i].style.transform=`translateX(${d*-28}vw) rotate(${d*-14}deg) scale(${1-Math.min(1,Math.abs(d))*.25})`;
+      names[i].style.transform=`translate(calc(-50% + ${d*40}vw),-55%)`;
+      cards[i].style.transform=`translateX(${d*-12}vw)`;cardImgs[i].style.transform=`translateX(${d*-8}%) scale(1.12)`});
+    const ai=Math.round(pos);if(ai!==curAi){curAi=ai;panels.forEach((pn,i)=>{pn.inert=i!==ai;pn.setAttribute('aria-hidden',i!==ai)});$('#lnNum').textContent='0'+(ai+1);$('#lnBar').style.transform=`scaleX(${(ai+1)/P.length})`;
+      nav.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===ai))}}
+  /* story */
+  const srTop=M.sTop-y;
+  if(srTop<vh*1.1&&srTop>-vh*1.5){const sp=clamp((vh-srTop)/(vh*.85)),e2=ease(clamp(sp));const fan=[[-12,-14,60],[0,-4,0],[11,6,-50]];
+    phs.forEach((ph,i)=>{const f=fan[i];ph.style.transform=`translate(${lerp(i===0?40:i===2?-40:0,0,e2)}%,${lerp(60,0,e2)}px) rotate(${lerp(0,f[0],e2)}deg)`;ph.style.opacity=clamp(sp*2.2-i*.25)})}
+  /* racha */
+  /* the sunrise begins while the section is still arriving, so there is no empty screen */
+  if(near(y,vh,M.rTop,M.rH)){const pre=vh*.85;rachaAt(clamp((y-M.rTop+pre)/(M.rH-vh+pre)),mob);rTop.style.opacity=clamp((M.rTop-y)/(vh*.25))}
+}
+requestAnimationFrame(frame);
+if(reduce){ings.forEach((el,i)=>{const a=(-135+i*90)*Math.PI/180;el.style.transform=`translate(calc(-50% + ${Math.cos(a)*Math.min(innerWidth*.3,470)}px),calc(-50% + ${Math.sin(a)*innerHeight*.2}px))`});rachaAt(1,innerWidth<820)}
+}
+/* after a language switch, re-measure text-dependent layout */
+addEventListener('langchange',()=>{requestAnimationFrame(()=>{moveInd();measure()})});
+</script>
+
+<style>
+/* Georgian: no capitals, longer words, larger glyphs than Cormorant, so sizes and tracking are tuned */
+html[lang=ka] .eyebrow,html[lang=ka] .kick,html[lang=ka] footer h4{letter-spacing:0;text-transform:none}
+html[lang=ka] .hero h1{font-size:clamp(40px,5.4vw,84px);line-height:1.08}
+html[lang=ka] h2{font-size:clamp(30px,3.6vw,52px)!important;line-height:1.15!important}
+html[lang=ka] .story h2{font-size:clamp(30px,3.4vw,50px)!important}
+html[lang=ka] .promises b{font-size:clamp(22px,2.1vw,32px);line-height:1.25}
+html[lang=ka] .r-head h2{font-size:clamp(34px,5vw,80px)!important}
+html[lang=ka] .info h3,html[lang=ka] .panel h3{font-size:clamp(28px,3vw,46px)!important;line-height:1.15}
+html[lang=ka] .use p{font-size:clamp(18px,1.5vw,22px);line-height:1.5}
+html[lang=ka] .nmv{font-size:.72em}
+html[lang=ka] .giant .w{font-family:var(--serif)}
+html[lang=ka] body{font-size:15.5px}
+/* Georgian has no italic tradition: emphasis is colour, not slant */
+html[lang=ka] i,html[lang=ka] em{font-style:normal}
+html[lang=ka] .brand span{letter-spacing:.04em;text-transform:none;font-family:'Noto Serif Georgian',serif;font-size:19px}
+html[lang=ka] .name-bg{display:none}
+@media (max-width:820px){html[lang=ka] .hero h1{font-size:32px}html[lang=ka] .hero p{font-size:15px;margin-bottom:16px}html[lang=ka] .orbit-head h2{font-size:24px!important}html[lang=ka] .trust{font-size:12.5px}.lang{min-width:40px;min-height:40px;margin-right:4px}}
+</style>
+</body>
+</html>
