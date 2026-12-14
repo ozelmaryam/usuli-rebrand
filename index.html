@@ -286,7 +286,7 @@ body.ready .hero .fade{opacity:1;transform:none}
 
 <!-- COLLECTION: pinned horizontal lineup -->
 <style>
-.lineup{position:relative;z-index:33;margin-top:-100vh;height:calc(var(--n,5) * 64vh + 36vh);background:var(--forest);border-radius:28px 28px 0 0;box-shadow:0 -30px 60px rgba(16,53,35,.14)}
+.lineup{position:relative;z-index:33;margin-top:-100vh;height:calc(var(--n,5) * 95vh + 5vh);background:var(--forest);border-radius:28px 28px 0 0;box-shadow:0 -30px 60px rgba(16,53,35,.14)}
 .ln-sticky{border-radius:inherit}
 .ln-sticky{position:sticky;top:0;height:100svh;overflow:hidden}
 .ln-track{display:flex;height:100%;will-change:transform}
@@ -803,7 +803,7 @@ function snapCheck(){clearTimeout(snapT);snapT=setTimeout(()=>{
   if(y<=M.lTop+2||y>=M.lTop+span-2)return;
   const pos=(y-M.lTop)/span*(P.length-1),ni=Math.round(pos);if(Math.abs(pos-ni)<.015)return;
   const target=M.lTop+span*ni/(P.length-1);
-  if(lenis)lenis.scrollTo(target,{duration:.75});else scrollTo({top:target,behavior:reduce?'auto':'smooth'})},160)}
+  if(lenis)lenis.scrollTo(target,{duration:1.6,easing:t=>-(Math.cos(Math.PI*t)-1)/2});else scrollTo({top:target,behavior:reduce?'auto':'smooth'})},450)}
 addEventListener('scroll',snapCheck,{passive:true});
 
 /* inside */
@@ -948,7 +948,7 @@ function rachaAt(rp,mob){
   rDesc.style.top=(H/2-lift+hh*s/2+(mob?32:52))+'px';
   rDesc.style.opacity=k;rDesc.style.transform=`translate3d(-50%,${(1-k)*18}px,0)`}
 /* measure once (and on resize) instead of every frame */
-const absTop=el=>el.getBoundingClientRect().top+scrollY;let M={},dirty=true,pY=-1,pW=0,pH=0,curAi=-1,ingK=[];
+const absTop=el=>el.getBoundingClientRect().top+scrollY;let M={},dirty=true,pY=-1,pW=0,pH=0,curAi=-1,ingK=[],lnPos=null;
 function measure(){M={oTop:absTop(orbit),oH:orbit.offsetHeight,lTop:absTop(line),lH:line.offsetHeight,sTop:absTop(story),rTop:absTop(racha),rH:racha.offsetHeight,docH:document.documentElement.scrollHeight,par:pars.map(el=>absTop(el.parentElement)),parH:pars.map(el=>el.parentElement.offsetHeight),rStick:racha.firstElementChild.clientHeight,rHeadH:rHead.offsetHeight};dirty=true}
 measure();addEventListener('resize',measure);addEventListener('load',measure);document.fonts&&document.fonts.ready.then(measure);
 try{new ResizeObserver(()=>measure()).observe(document.body)}catch(e){}
@@ -998,7 +998,9 @@ function frame(now){
     if(moving)dirty=true}
   /* lineup */
   if(near(y,vh,M.lTop,M.lH)){
-    const lp=clamp((y-M.lTop)/(M.lH-vh));let pos=lp*(P.length-1);if(Math.abs(pos-Math.round(pos))<.012)pos=Math.round(pos);
+    const lp=clamp((y-M.lTop)/(M.lH-vh));let tp=lp*(P.length-1);const fl=Math.min(Math.floor(tp),P.length-2);tp=fl+soft(clamp(tp-fl));
+    /* glide toward the scroll position, like the ingredients, so products never jump */
+    let pos=lnPos===null?tp:lnPos+(tp-lnPos)*.07;if(Math.abs(tp-pos)<.0015)pos=tp;else dirty=true;lnPos=pos;
     track.style.transform=`translate3d(${-pos*vw}px,0,0)`;
     panels.forEach((pn,i)=>{const d=i-pos;if(Math.abs(d)>1.2)return;
       prods[i].style.transform=`translateX(${d*-28}vw) rotate(${d*-14}deg) scale(${1-Math.min(1,Math.abs(d))*.25})`;
