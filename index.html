@@ -382,12 +382,13 @@ body.ready .hero .fade{opacity:1;transform:none}
 
 <!-- RACHA: expanding window -->
 <style>
-.racha{position:relative;height:135vh;background:var(--paper)}
+.racha{position:relative;height:165vh;background:var(--paper)}
 .r-sticky{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
 .r-bg{position:absolute;inset:0;z-index:1}
 .r-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:opacity}
 .r-bg .soft{filter:blur(10px) saturate(1.2);transform:scale(1.12)}
-.r-bg .sharp{filter:saturate(1.08) brightness(1.02);will-change:opacity,transform}
+.r-bg .soft{display:none}
+.r-bg .sharp{will-change:opacity,transform;backface-visibility:hidden}
 .r-sun{position:absolute;left:0;right:0;top:0;height:250%;z-index:2;pointer-events:none;will-change:transform;
   background:linear-gradient(180deg,rgba(246,245,238,0) 0%,rgba(246,245,238,.55) 14%,var(--paper) 30%,var(--paper) 100%)}
 body.rm .r-sun{display:none}
@@ -405,7 +406,7 @@ body.rm .r-sun{display:none}
 </style>
 <section class="racha" id="racha" aria-labelledby="rachaTitle">
   <div class="r-sticky">
-    <div class="r-bg"><img class="soft" id="rSoft" src="images/meadow_soft.webp" alt=""><img class="sharp" id="rSharp" src="images/meadow.webp" srcset="images/meadow-640.webp 640w, images/meadow.webp 1536w" sizes="(max-width:820px) 100vw, 60vw" alt="A mountain meadow of wild herbs in Racha"></div>
+    <div class="r-bg"><img class="soft" id="rSoft" src="images/meadow_soft.webp" alt=""><img class="sharp" id="rSharp" src="images/meadow.webp" srcset="images/meadow-640.webp 640w, images/meadow.webp 1536w" sizes="100vw" alt="A mountain meadow of wild herbs in Racha"></div>
     <div class="r-sun" id="rSun"></div><div class="r-top" id="rTop"></div><div class="r-shade" id="rShade"></div>
     <div class="r-text">
       <div class="r-head" id="rHead"><div class="eyebrow">Racha, Georgia</div><h2><span>Where our</span><span><i>plants grow</i></span></h2></div>
@@ -939,7 +940,7 @@ const soft=x=>.5-Math.cos(Math.PI*clamp(x))/2; /* gentle sine ease */
 function rachaAt(rp,mob){
   /* sunrise: a soft edge of paper slides down, uncovering sky, then hills, then flowers */
   const sr=soft(rp/.55),h=soft((rp-.3)/.4),k=soft((rp-.6)/.28);
-  rSoft.style.opacity=0;rSharp.style.opacity=1;rSharp.style.transform=`scale(${lerp(1.06,1,sr)})`;
+  rSoft.style.opacity=0;rSharp.style.opacity=1;rSharp.style.transform=`translate3d(0,0,0) scale(${lerp(1.06,1,sr)})`;
   rSun.style.transform=`translate3d(0,${lerp(-26,40,sr)}%,0)`;
   rShade.style.opacity=soft((sr-.3)/.5)*.85;
   const c=soft((sr-.4)/.3);rHead.style.color=mixC([16,53,35],[250,250,244],c);rHead.style.setProperty('--ri',mixC([44,122,71],[222,240,208],c));
@@ -948,7 +949,7 @@ function rachaAt(rp,mob){
   rDesc.style.top=(H/2-lift+hh*s/2+(mob?32:52))+'px';
   rDesc.style.opacity=k;rDesc.style.transform=`translate3d(-50%,${(1-k)*18}px,0)`}
 /* measure once (and on resize) instead of every frame */
-const absTop=el=>el.getBoundingClientRect().top+scrollY;let M={},dirty=true,pY=-1,pW=0,pH=0,curAi=-1,ingK=[],lnPos=null;
+const absTop=el=>el.getBoundingClientRect().top+scrollY;let M={},dirty=true,pY=-1,pW=0,pH=0,curAi=-1,ingK=[],lnPos=null,stPos=null,rPos=null;
 function measure(){M={oTop:absTop(orbit),oH:orbit.offsetHeight,lTop:absTop(line),lH:line.offsetHeight,sTop:absTop(story),rTop:absTop(racha),rH:racha.offsetHeight,docH:document.documentElement.scrollHeight,par:pars.map(el=>absTop(el.parentElement)),parH:pars.map(el=>el.parentElement.offsetHeight),rStick:racha.firstElementChild.clientHeight,rHeadH:rHead.offsetHeight};dirty=true}
 measure();addEventListener('resize',measure);addEventListener('load',measure);document.fonts&&document.fonts.ready.then(measure);
 try{new ResizeObserver(()=>measure()).observe(document.body)}catch(e){}
@@ -1010,11 +1011,15 @@ function frame(now){
       nav.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===ai))}}
   /* story */
   const srTop=M.sTop-y;
-  if(srTop<vh*1.1&&srTop>-vh*1.5){const sp=clamp((vh-srTop)/(vh*.85)),e2=ease(clamp(sp));const fan=[[-12,-14,60],[0,-4,0],[11,6,-50]];
-    phs.forEach((ph,i)=>{const f=fan[i];ph.style.transform=`translate(${lerp(i===0?40:i===2?-40:0,0,e2)}%,${lerp(60,0,e2)}px) rotate(${lerp(0,f[0],e2)}deg)`;ph.style.opacity=clamp(sp*2.2-i*.25)})}
+  if(srTop<vh*1.1&&srTop>-vh*1.5){const tsp=clamp((vh-srTop)/(vh*1.25));const fan=[[-12,-14,60],[0,-4,0],[11,6,-50]];
+    /* glide like the ingredients and products: photos settle in one after another */
+    let sp=stPos===null?tsp:stPos+(tsp-stPos)*.07;if(Math.abs(tsp-sp)<.0015)sp=tsp;else dirty=true;stPos=sp;
+    phs.forEach((ph,i)=>{const f=fan[i],e2=soft(clamp((sp-i*.14)/.62));ph.style.transform=`translate(${lerp(i===0?40:i===2?-40:0,0,e2)}%,${lerp(60,0,e2)}px) rotate(${lerp(0,f[0],e2)}deg)`;ph.style.opacity=soft(clamp(e2*1.5))})}
   /* racha */
   /* the sunrise begins while the section is still arriving, so there is no empty screen */
-  if(near(y,vh,M.rTop,M.rH)){const pre=vh*.85;rachaAt(clamp((y-M.rTop+pre)/(M.rH-vh+pre)),mob);rTop.style.opacity=clamp((M.rTop-y)/(vh*.25))}
+  if(near(y,vh,M.rTop,M.rH)){const pre=vh*.85,trp=clamp((y-M.rTop+pre)/((M.rH-vh+pre)*.84));
+    /* glide like the other sections, and finish a little early so the text rests before the page moves on */
+    let rp=rPos===null?trp:rPos+(trp-rPos)*.07;if(Math.abs(trp-rp)<.0015)rp=trp;else dirty=true;rPos=rp;rachaAt(rp,mob);rTop.style.opacity=clamp((M.rTop-y)/(vh*.25))}
 }
 requestAnimationFrame(frame);
 if(reduce){ings.forEach((el,i)=>{const a=(-135+i*90)*Math.PI/180;el.style.transform=`translate(calc(-50% + ${Math.cos(a)*Math.min(innerWidth*.3,470)}px),calc(-50% + ${Math.sin(a)*innerHeight*.2}px))`});rachaAt(1,innerWidth<820)}
